@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+
+<control type="group">
+	<visible>Player.ShowInfo | Player.Paused | Player.Forwarding | Player.Rewinding</visible>
+	<visible>!Window.IsVisible(VideoOSD)</visible>
+	<animation effect="fade" time="250">VisibleChange</animation>
+	
+<control type="image">
+	<left>0</left><top>620</top><width>1920</width><height>460</height>
+	<texture colordiffuse="F2000000">common/grad_v.png</texture>
+</control>
+<control type="label">
+	<left>80</left><top>770</top><width>1760</width><height>70</height>
+	<font>font_title</font><align>right</align>
+	<label>$INFO[VideoPlayer.Title]</label>
+</control>
+<control type="label">
+	<left>80</left><top>840</top><width>1760</width><height>40</height>
+	<font>font_small</font><textcolor>dim</textcolor><align>right</align>
+	<label>$INFO[VideoPlayer.TVShowTitle,, ]$INFO[VideoPlayer.Year]$INFO[Player.FinishTime,  •  מסתיים ב-]</label>
+</control>
+<control type="progress">
+	<left>80</left><top>900</top><width>1760</width><height>12</height>
+	<texturebg border="6" colordiffuse="30FFFFFF">common/pill.png</texturebg>
+	<midtexture border="6" colordiffuse="60FFFFFF">common/pill.png</midtexture>
+	<info>Player.ProgressCache</info>
+</control>
+<control type="progress">
+	<left>80</left><top>900</top><width>1760</width><height>12</height>
+	<texturebg/>
+	<midtexture border="6" colordiffuse="accent">common/pill.png</midtexture>
+	<info>Player.Progress</info>
+</control>
+<control type="label">
+	<left>80</left><top>924</top><width>400</width><height>40</height>
+	<font>font_small_bold</font><align>left</align>
+	<label>$INFO[Player.Time]</label>
+</control>
+<control type="label">
+	<left>1440</left><top>924</top><width>400</width><height>40</height>
+	<font>font_small</font><textcolor>dim</textcolor><align>right</align>
+	<label>$INFO[Player.Duration]</label>
+</control>
+</control>
+<control type="group">
+	<visible>Player.Paused + !Window.IsVisible(VideoOSD)</visible>
+	<animation effect="fade" time="200">VisibleChange</animation>
+	<left>880</left><top>420</top>
+	<control type="image"><width>160</width><height>160</height><texture colordiffuse="B3000000">common/circle.png</texture></control>
+	<control type="image"><left>40</left><top>40</top><width>80</width><height>80</height><texture>icons/pause.png</texture></control>
+</control>
+<control type="group">
+	<visible>Player.Caching</visible>
+	<include content="Spinner"><param name="left">920</param><param name="top">500</param><param name="size">80</param></include>
+	<control type="label"><left>760</left><top>600</top><width>400</width><height>40</height><align>center</align><font>font_small</font><label>טוען... $INFO[Player.CacheLevel]%</label></control>
+</control>
+	</controls>
+</window>

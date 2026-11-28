@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">450</defaultcontrol>
+	<include>DialogPop</include>
+	<controls>
+
+<include>DialogShade</include>
+<control type="group">
+	<left>260</left><top>70</top><width>1400</width><height>940</height>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">1400</param><param name="height">940</param><param name="color">panel</param></include>
+	<control type="label" id="411">
+	<left>50</left><top>26</top><width>1300</width><height>56</height>
+	<font>font_heading</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+	<label></label>
+</control>
+<control type="image">
+	<left>50</left><top>92</top><width>1300</width><height>2</height>
+	<texture colordiffuse="20FFFFFF">common/white.png</texture>
+</control>
+	<control type="label" id="412">
+		<left>50</left><top>100</top><width>1300</width><height>40</height>
+		<font>font_small</font><textcolor>accent</textcolor><align>right</align>
+	</control>
+	<control type="list" id="450">
+	<left>50</left><top>150</top><width>1050</width><height>760</height><onleft>9000</onleft><onright>9000</onright>
+	<itemlayout height="80" width="1050">
+	<control type="image">
+		<left>980</left><top>14</top><width>48</width><height>48</height>
+		<texture background="true">$INFO[ListItem.Icon]</texture><aspectratio>keep</aspectratio>
+	</control>
+	<control type="label">
+		<left>30</left><top>0</top><width>930</width><height>76</height>
+		<font>font_body</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+		<label>$INFO[ListItem.Label]</label>
+	</control></itemlayout>
+	<focusedlayout height="80" width="1050"><control type="image"><width>1050</width><height>76</height><texture border="16" colordiffuse="accent">common/panel_sm.png</texture><visible>Control.HasFocus(450)</visible></control>
+	<control type="image">
+		<left>980</left><top>14</top><width>48</width><height>48</height>
+		<texture background="true">$INFO[ListItem.Icon]</texture><aspectratio>keep</aspectratio>
+	</control>
+	<control type="label">
+		<left>30</left><top>0</top><width>930</width><height>76</height>
+		<font>font_body_bold</font><textcolor>FFFFFFFF</textcolor><align>right</align><aligny>center</aligny>
+		<label>$INFO[ListItem.Label]</label>
+	</control></focusedlayout>
+</control>
+	<control type="grouplist" id="9000">
+		<left>1120</left><top>150</top><width>240</width><height>500</height><itemgap>14</itemgap>
+		<onleft>450</onleft><onright>450</onright>
+		<control type="button" id="413"><width>240</width><height>76</height><label>אישור</label></control>
+		<control type="button" id="414"><width>240</width><height>76</height><label>ביטול</label></control>
+		<control type="button" id="415"><width>240</width><height>76</height><font>font_small_bold</font><label>תיקייה חדשה</label></control>
+		<control type="button" id="416"><width>240</width><height>76</height><font>font_small_bold</font><label>היפוך</label></control>
+	</control>
+</control>
+	</controls>
+</window>

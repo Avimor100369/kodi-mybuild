@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<coordinates><left>620</left><top>140</top></coordinates>
+	<defaultcontrol always="true">996</defaultcontrol>
+	<include>DialogPop</include>
+	<controls>
+
+<include>DialogShade</include>
+<control type="group">
+	<left>0</left><top>0</top><width>680</width><height>900</height>
+	<control type="image" id="999">
+		<left>0</left><top>0</top><width>680</width><height>200</height>
+		<texture border="32" colordiffuse="panel">common/panel.png</texture>
+	</control>
+	<control type="grouplist" id="996">
+		<left>30</left><top>30</top><width>620</width><height>840</height>
+		<itemgap>6</itemgap>
+	</control>
+	<control type="button" id="1000">
+		<width>620</width><height>76</height>
+		<font>font_body</font><align>right</align><textoffsetx>30</textoffsetx>
+		<texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus>
+	</control>
+</control>
+	</controls>
+</window>

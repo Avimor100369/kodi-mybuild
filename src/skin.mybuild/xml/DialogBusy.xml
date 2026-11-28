@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+
+<control type="group">
+	<left>880</left><top>460</top><width>160</width><height>160</height>
+	<animation effect="fade" start="0" end="100" time="300" delay="300">WindowOpen</animation>
+	<include content="Panel"><param name="width">160</param><param name="height">160</param></include>
+	<include content="Spinner"><param name="left">40</param><param name="top">40</param><param name="size">80</param></include>
+	<control type="progress" id="10">
+		<left>20</left><top>136</top><width>120</width><height>6</height>
+		<visible>Integer.IsGreater(System.Progressbar,0)</visible>
+		<info>System.Progressbar</info>
+	</control>
+</control>
+	</controls>
+</window>

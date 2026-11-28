@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+
+<control type="image" id="1">
+	<width>40</width><height>40</height><texture>common/pointer.png</texture>
+	<animation effect="zoom" end="90" time="100" center="auto" condition="Window.IsActive(Pointer)">Conditional</animation>
+</control>
+	</controls>
+</window>

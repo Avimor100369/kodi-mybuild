@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<onload>ReplaceWindow(Home)</onload>
+	<controls>
+		<control type="image"><texture>special://skin/backgrounds/dark.jpg</texture></control>
+	</controls>
+</window>

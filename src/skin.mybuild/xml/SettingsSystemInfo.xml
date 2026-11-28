@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">9000</defaultcontrol>
+	<include>FadeWindow</include>
+	<controls>
+
+<include>GlobalBackground</include>
+<include content="WindowHeader"><param name="title">מידע מערכת</param></include>
+<include content="Panel"><param name="left">60</param><param name="top">170</param><param name="width">1800</param><param name="height">870</param><param name="color">panel_glass</param></include>
+<control type="grouplist" id="9000">
+	<left>1440</left><top>200</top><width>390</width><height>800</height><itemgap>8</itemgap>
+	<control type="button" id="94"><width>390</width><height>76</height><font>font_body</font><align>right</align><texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control><control type="button" id="95"><width>390</width><height>76</height><font>font_body</font><align>right</align><texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control><control type="button" id="96"><width>390</width><height>76</height><font>font_body</font><align>right</align><texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control><control type="button" id="97"><width>390</width><height>76</height><font>font_body</font><align>right</align><texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control><control type="button" id="98"><width>390</width><height>76</height><font>font_body</font><align>right</align><texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control><control type="button" id="99"><width>390</width><height>76</height><font>font_body</font><align>right</align><texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control><control type="button" id="100"><width>390</width><height>76</height><font>font_body</font><align>right</align><texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control>
+</control>
+<control type="label" id="2">
+	<left>100</left><top>274</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="3">
+	<left>100</left><top>336</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="4">
+	<left>100</left><top>398</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="5">
+	<left>100</left><top>460</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="6">
+	<left>100</left><top>522</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="7">
+	<left>100</left><top>584</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="8">
+	<left>100</left><top>646</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="9">
+	<left>100</left><top>708</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="10">
+	<left>100</left><top>770</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="11">
+	<left>100</left><top>832</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="12">
+	<left>100</left><top>894</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control><control type="label" id="13">
+	<left>100</left><top>956</top><width>1200</width><height>56</height>
+	<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+</control>
+<control type="label">
+	<left>100</left><top>980</top><width>1270</width><height>40</height>
+	<font>font_small</font><textcolor>dimmer</textcolor><align>right</align>
+	<label>Kodi $INFO[System.BuildVersion]  •  $INFO[System.FriendlyName]  •  CPU $INFO[System.CPUUsage]  •  זיכרון $INFO[System.Memory(used.percent)]</label>
+</control>
+	</controls>
+</window>

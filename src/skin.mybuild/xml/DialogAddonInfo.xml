@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">12</defaultcontrol>
+	<include>DialogPop</include>
+	<controls>
+
+<include>DialogShade</include>
+<control type="group">
+	<left>160</left><top>110</top><width>1600</width><height>860</height>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">1600</param><param name="height">860</param><param name="color">panel</param></include>
+	<control type="image">
+		<left>1270</left><top>50</top><width>280</width><height>280</height>
+		<texture diffuse="masks/mask_square.png">$INFO[ListItem.Icon]</texture><aspectratio>keep</aspectratio>
+	</control>
+	<control type="label">
+		<left>50</left><top>50</top><width>1180</width><height>70</height>
+		<font>font_title</font><align>right</align>
+		<label>$INFO[ListItem.AddonName]</label>
+	</control>
+	<control type="label">
+		<left>50</left><top>126</top><width>1180</width><height>40</height>
+		<font>font_small</font><textcolor>accent</textcolor><align>right</align>
+		<label>$INFO[ListItem.AddonVersion,גרסה ]$INFO[ListItem.AddonCreator,  •  ]</label>
+	</control>
+	<control type="textbox">
+		<left>50</left><top>190</top><width>1180</width><height>440</height>
+		<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+		<autoscroll delay="6000" time="2500" repeat="8000">true</autoscroll>
+		<label>$INFO[ListItem.AddonDescription]</label>
+	</control>
+	<control type="grouplist" id="9000">
+		<left>50</left><top>700</top><width>1500</width><height>90</height>
+		<orientation>horizontal</orientation><itemgap>14</itemgap><align>right</align>
+		<control type="button" id="12"><width>200</width><height>76</height><font>font_small_bold</font><label>פתח</label></control>
+		<control type="button" id="6"><width>200</width><height>76</height><font>font_small_bold</font><label>התקן</label></control>
+		<control type="button" id="8"><width>200</width><height>76</height><font>font_small_bold</font><label>עדכן</label></control>
+		<control type="button" id="7"><width>200</width><height>76</height><font>font_small_bold</font><label>הפעל</label></control>
+		<control type="button" id="9"><width>200</width><height>76</height><font>font_small_bold</font><label>הגדרות</label></control>
+		<control type="button" id="10"><width>200</width><height>76</height><font>font_small_bold</font><label>תלויות</label></control>
+		<control type="radiobutton" id="13"><width>260</width><height>76</height><font>font_small_bold</font><label>עדכון אוטומטי</label></control>
+	</control>
+</control>
+	</controls>
+</window>

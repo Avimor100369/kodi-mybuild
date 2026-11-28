@@ -1,0 +1,1074 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">9100</defaultcontrol>
+	<backgroundcolor>FF000000</backgroundcolor>
+	<controls>
+		<control type="image">
+			<texture>special://skin/backgrounds/dark.jpg</texture>
+		</control>
+
+		<!-- ============ HERO ============ -->
+		<control type="group">
+			<visible>!ControlGroup(9020).HasFocus</visible>
+			<animation effect="fade" time="250">VisibleChange</animation>
+			<control type="image">
+				<left>0</left><top>0</top><width>1920</width><height>800</height>
+				<texture background="true">$VAR[HeroArt]</texture>
+				<aspectratio>scale</aspectratio>
+				<fadetime>450</fadetime>
+				<visible>!Skin.HasSetting(home_no_hero)</visible>
+			</control>
+			<!-- fades: right side (text) and bottom -->
+			<control type="image">
+				<left>620</left><top>0</top><width>1300</width><height>800</height>
+				<texture colordiffuse="F2000000">common/grad_h_r.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left><top>300</top><width>1920</width><height>500</height>
+				<texture colordiffuse="FF000000">common/grad_v.png</texture>
+			</control>
+			<control type="image">
+				<left>0</left><top>800</top><width>1920</width><height>280</height>
+				<texture colordiffuse="FF000000">common/white.png</texture>
+			</control>
+			<control type="group">
+				<left>960</left><top>70</top>
+				<control type="label">
+					<left>0</left><top>0</top><width>860</width><height>50</height>
+					<font>font_body_bold</font><textcolor>accent</textcolor><align>right</align>
+					<label>$VAR[HeroKicker]</label>
+				</control>
+				<control type="textbox">
+					<left>0</left><top>52</top><width>860</width><height>170</height>
+					<font>font_huge</font><textcolor>text</textcolor><align>right</align>
+					<label>$VAR[HeroTitle]</label>
+				</control>
+				<control type="label">
+					<left>0</left><top>232</top><width>860</width><height>40</height>
+					<font>font_small_bold</font><textcolor>FF46D369</textcolor><align>right</align>
+					<label>$VAR[HeroMeta]</label>
+				</control>
+				<control type="textbox">
+					<left>0</left><top>282</top><width>860</width><height>130</height>
+					<font>font_plot</font><textcolor>FFDDDDDD</textcolor><align>right</align>
+					<label>$VAR[HeroPlot]</label>
+				</control>
+				<control type="group">
+					<top>436</top>
+					<visible>!Control.HasFocus(9100)</visible>
+					<control type="image">
+						<left>600</left><top>0</top><width>260</width><height>72</height>
+						<texture border="16" colordiffuse="text">common/panel_sm.png</texture>
+					</control>
+					<control type="image">
+						<left>780</left><top>18</top><width>36</width><height>36</height>
+						<texture colordiffuse="FF000000">icons/play.png</texture>
+					</control>
+					<control type="label">
+						<left>600</left><top>0</top><width>170</width><height>72</height>
+						<font>font_body_bold</font><textcolor>FF000000</textcolor><align>center</align><aligny>center</aligny>
+						<label>OK לצפייה</label>
+					</control>
+					<control type="image">
+						<left>320</left><top>0</top><width>260</width><height>72</height>
+						<texture border="16" colordiffuse="99808080">common/panel_sm.png</texture>
+					</control>
+					<control type="label">
+						<left>320</left><top>0</top><width>260</width><height>72</height>
+						<font>font_body_bold</font><textcolor>text</textcolor><align>center</align><aligny>center</aligny>
+						<label>תפריט: אפשרויות</label>
+					</control>
+				</control>
+			</control>
+		</control>
+
+		<!-- clock -->
+		<control type="label">
+			<left>160</left><top>40</top><width>400</width><height>50</height>
+			<font>font_heading</font><textcolor>FFDDDDDD</textcolor><align>left</align>
+			<label>$INFO[System.Time]</label>
+		</control>
+
+		<!-- ============ ROWS ============ -->
+		<control type="grouplist" id="9000">
+			<left>120</left><top>600</top><width>1800</width><height>480</height>
+			<orientation>vertical</orientation><itemgap>6</itemgap>
+			<scrolltime tween="cubic" easing="out">350</scrolltime>
+			<onleft>9020</onleft>
+			<usecontrolcoords>false</usecontrolcoords>
+			<control type="group" id="9101">
+				<width>1800</width><height>300</height>
+				<control type="label">
+					<left>0</left><top>0</top><width>1740</width><height>50</height>
+					<font>font_heading</font><textcolor>text</textcolor><align>right</align>
+					<label>קטגוריות</label>
+				</control>
+				<control type="list" id="9100">
+					<left>0</left><top>52</top><width>1800</width><height>240</height>
+					<orientation>horizontal</orientation>
+					<onleft>9020</onleft>
+					<onup>9100</onup><ondown>9110</ondown>
+					<scrolltime tween="cubic" easing="out">300</scrolltime>
+					<itemlayout width="340" height="240">
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture>$INFO[ListItem.Icon]</texture>
+						</control>
+						<control type="label">
+							<left>24</left><top>146</top><width>292</width><height>44</height>
+							<font>font_label</font><textcolor>text</textcolor><align>right</align>
+							<shadowcolor>CC000000</shadowcolor>
+							<label>$INFO[ListItem.Label]</label>
+						</control>
+					</itemlayout>
+					<focusedlayout width="340" height="240">
+						<control type="group">
+							<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="out" center="170,106" condition="Control.HasFocus(9100) + !Skin.HasSetting(reduced_motion)">Conditional</animation>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture>$INFO[ListItem.Icon]</texture>
+							</control>
+							<control type="image">
+								<left>-2</left><top>4</top><width>344</width><height>204</height>
+								<texture border="40" colordiffuse="text">common/focus_ring.png</texture>
+								<visible>Control.HasFocus(9100)</visible>
+							</control>
+							<control type="label">
+								<left>24</left><top>146</top><width>292</width><height>44</height>
+								<font>font_label</font><textcolor>text</textcolor><align>right</align>
+								<shadowcolor>CC000000</shadowcolor>
+								<label>$INFO[ListItem.Label]</label>
+							</control>
+						</control>
+					</focusedlayout>
+					<content>
+					<item id="1">
+						<label>חיפוש</label>
+						<icon>tiles/search.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?action=search",return)</onclick>
+					</item>
+					<item id="2">
+						<label>המשך צפייה</label>
+						<icon>tiles/continue.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?action=continue",return)</onclick>
+					</item>
+					<item id="3">
+						<label>סרטים חינמיים</label>
+						<icon>tiles/movies.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=movies",return)</onclick>
+					</item>
+					<item id="4">
+						<label>סדרות</label>
+						<icon>tiles/series.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=series",return)</onclick>
+					</item>
+					<item id="5">
+						<label>ילדים</label>
+						<icon>tiles/kids.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=kids",return)</onclick>
+					</item>
+					<item id="6">
+						<label>תיעודי</label>
+						<icon>tiles/docu.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=docu",return)</onclick>
+					</item>
+					<item id="7">
+						<label>מדע וידע</label>
+						<icon>tiles/science.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=science",return)</onclick>
+					</item>
+					<item id="8">
+						<label>בישול</label>
+						<icon>tiles/food.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=food",return)</onclick>
+					</item>
+					<item id="9">
+						<label>טיולים וטבע</label>
+						<icon>tiles/travel.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=travel",return)</onclick>
+					</item>
+					<item id="10">
+						<label>חדשות</label>
+						<icon>tiles/news.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=news",return)</onclick>
+					</item>
+					<item id="11">
+						<label>קומדיה</label>
+						<icon>tiles/comedy.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=comedy",return)</onclick>
+					</item>
+					<item id="12">
+						<label>ספורט</label>
+						<icon>tiles/sport.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=sport",return)</onclick>
+					</item>
+					<item id="13">
+						<label>כושר</label>
+						<icon>tiles/fitness.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=fitness",return)</onclick>
+					</item>
+					<item id="14">
+						<label>ללמוד</label>
+						<icon>tiles/learn.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=learn",return)</onclick>
+					</item>
+					<item id="15">
+						<label>עשה זאת בעצמך</label>
+						<icon>tiles/diy.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=diy",return)</onclick>
+					</item>
+					<item id="16">
+						<label>בעלי חיים</label>
+						<icon>tiles/animals.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=animals",return)</onclick>
+					</item>
+					<item id="17">
+						<label>רכב</label>
+						<icon>tiles/cars.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=cars",return)</onclick>
+					</item>
+					<item id="18">
+						<label>גיימינג</label>
+						<icon>tiles/games.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=games",return)</onclick>
+					</item>
+					<item id="19">
+						<label>פודקאסטים</label>
+						<icon>tiles/podcasts.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=podcasts",return)</onclick>
+					</item>
+					<item id="20">
+						<label>רגיעה ושינה</label>
+						<icon>tiles/relax.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=relax",return)</onclick>
+					</item>
+					<item id="21">
+						<label>מוזיקה</label>
+						<icon>tiles/music.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?cat=music",return)</onclick>
+					</item>
+					<item id="22">
+						<label>הסרטים שלי</label>
+						<icon>tiles/mymovies.png</icon>
+						<onclick>ActivateWindow(Videos,videodb://movies/titles/,return)</onclick>
+					</item>
+					<item id="23">
+						<label>הסדרות שלי</label>
+						<icon>tiles/myshows.png</icon>
+						<onclick>ActivateWindow(Videos,videodb://tvshows/titles/,return)</onclick>
+					</item>
+					<item id="24">
+						<label>YouTube</label>
+						<icon>tiles/youtube.png</icon>
+						<onclick>ActivateWindow(Videos,"plugin://plugin.video.youtube/",return)</onclick>
+					</item>
+					<item id="25">
+						<label>רדיו</label>
+						<icon>tiles/radio.png</icon>
+						<onclick>ActivateWindow(Music,"plugin://plugin.audio.radio_de/",return)</onclick>
+					</item>
+					<item id="26">
+						<label>מועדפים</label>
+						<icon>tiles/favourites.png</icon>
+						<onclick>ActivateWindow(Favourites)</onclick>
+					</item>
+					<item id="27">
+						<label>הגדרות</label>
+						<icon>tiles/settings.png</icon>
+						<onclick>ActivateWindow(Settings)</onclick>
+					</item>
+					</content>
+				</control>
+			</control>
+			<control type="group" id="9111">
+				<width>1800</width><height>290</height>
+				<control type="label">
+					<left>0</left><top>0</top><width>1740</width><height>50</height>
+					<font>font_heading</font><textcolor>text</textcolor><align>right</align>
+					<label>פופולרי עכשיו</label>
+				</control>
+				<control type="label">
+					<left>0</left><top>8</top><width>600</width><height>40</height>
+					<font>font_small</font><textcolor>dim</textcolor><align>left</align>
+					<label>$INFO[Container(9110).NumItems,, פריטים]</label>
+					<visible>Control.HasFocus(9110)</visible>
+				</control>
+				<include content="Spinner"><param name="left">880</param><param name="top">120</param><param name="size">50</param><param name="visible">Container(9110).IsUpdating</param></include>
+				<control type="label">
+					<left>0</left><top>120</top><width>1740</width><height>50</height>
+					<font>font_body</font><textcolor>dimmer</textcolor><align>center</align>
+					<label>אין כרגע תוכן בשורה הזו</label>
+					<visible>Integer.IsEqual(Container(9110).NumItems,0) + !Container(9110).IsUpdating</visible>
+				</control>
+				<control type="list" id="9110">
+					<left>0</left><top>52</top><width>1800</width><height>230</height>
+					<orientation>horizontal</orientation>
+					<onleft>9020</onleft>
+					<onup>9100</onup><ondown>9120</ondown>
+					<scrolltime tween="cubic" easing="out">300</scrolltime>
+					<preloaditems>2</preloaditems>
+					<itemlayout width="340" height="230">
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+						</control>
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+						</control>
+						<control type="progress">
+							<left>26</left><top>184</top><width>288</width><height>5</height>
+							<info>ListItem.PercentPlayed</info>
+							<visible>ListItem.IsResumable</visible>
+						</control>
+					</itemlayout>
+					<focusedlayout width="340" height="230">
+						<control type="group">
+							<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="out" center="170,106" condition="Control.HasFocus(9110) + !Skin.HasSetting(reduced_motion)">Conditional</animation>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+							</control>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+							</control>
+							<control type="image">
+								<left>-2</left><top>4</top><width>344</width><height>204</height>
+								<texture border="40" colordiffuse="text">common/focus_ring.png</texture>
+								<visible>Control.HasFocus(9110)</visible>
+							</control>
+						</control>
+					</focusedlayout>
+					<content target="videos">plugin://plugin.video.youtube/special/popular_right_now/</content>
+				</control>
+			</control>
+			<control type="group" id="9121">
+				<width>1800</width><height>290</height>
+				<control type="label">
+					<left>0</left><top>0</top><width>1740</width><height>50</height>
+					<font>font_heading</font><textcolor>text</textcolor><align>right</align>
+					<label>סרטים מלאים בחינם</label>
+				</control>
+				<control type="label">
+					<left>0</left><top>8</top><width>600</width><height>40</height>
+					<font>font_small</font><textcolor>dim</textcolor><align>left</align>
+					<label>$INFO[Container(9120).NumItems,, פריטים]</label>
+					<visible>Control.HasFocus(9120)</visible>
+				</control>
+				<include content="Spinner"><param name="left">880</param><param name="top">120</param><param name="size">50</param><param name="visible">Container(9120).IsUpdating</param></include>
+				<control type="label">
+					<left>0</left><top>120</top><width>1740</width><height>50</height>
+					<font>font_body</font><textcolor>dimmer</textcolor><align>center</align>
+					<label>אין כרגע תוכן בשורה הזו</label>
+					<visible>Integer.IsEqual(Container(9120).NumItems,0) + !Container(9120).IsUpdating</visible>
+				</control>
+				<control type="list" id="9120">
+					<left>0</left><top>52</top><width>1800</width><height>230</height>
+					<orientation>horizontal</orientation>
+					<onleft>9020</onleft>
+					<onup>9110</onup><ondown>9130</ondown>
+					<scrolltime tween="cubic" easing="out">300</scrolltime>
+					<preloaditems>2</preloaditems>
+					<itemlayout width="340" height="230">
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+						</control>
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+						</control>
+						<control type="progress">
+							<left>26</left><top>184</top><width>288</width><height>5</height>
+							<info>ListItem.PercentPlayed</info>
+							<visible>ListItem.IsResumable</visible>
+						</control>
+					</itemlayout>
+					<focusedlayout width="340" height="230">
+						<control type="group">
+							<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="out" center="170,106" condition="Control.HasFocus(9120) + !Skin.HasSetting(reduced_motion)">Conditional</animation>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+							</control>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+							</control>
+							<control type="image">
+								<left>-2</left><top>4</top><width>344</width><height>204</height>
+								<texture border="40" colordiffuse="text">common/focus_ring.png</texture>
+								<visible>Control.HasFocus(9120)</visible>
+							</control>
+						</control>
+					</focusedlayout>
+					<content target="videos">plugin://plugin.video.youtube/kodion/search/query/?q=FilmRise+full+movie</content>
+				</control>
+			</control>
+			<control type="group" id="9131">
+				<width>1800</width><height>290</height>
+				<control type="label">
+					<left>0</left><top>0</top><width>1740</width><height>50</height>
+					<font>font_heading</font><textcolor>text</textcolor><align>right</align>
+					<label>סדרות ישראליות - כאן 11</label>
+				</control>
+				<control type="label">
+					<left>0</left><top>8</top><width>600</width><height>40</height>
+					<font>font_small</font><textcolor>dim</textcolor><align>left</align>
+					<label>$INFO[Container(9130).NumItems,, פריטים]</label>
+					<visible>Control.HasFocus(9130)</visible>
+				</control>
+				<include content="Spinner"><param name="left">880</param><param name="top">120</param><param name="size">50</param><param name="visible">Container(9130).IsUpdating</param></include>
+				<control type="label">
+					<left>0</left><top>120</top><width>1740</width><height>50</height>
+					<font>font_body</font><textcolor>dimmer</textcolor><align>center</align>
+					<label>אין כרגע תוכן בשורה הזו</label>
+					<visible>Integer.IsEqual(Container(9130).NumItems,0) + !Container(9130).IsUpdating</visible>
+				</control>
+				<control type="list" id="9130">
+					<left>0</left><top>52</top><width>1800</width><height>230</height>
+					<orientation>horizontal</orientation>
+					<onleft>9020</onleft>
+					<onup>9120</onup><ondown>9140</ondown>
+					<scrolltime tween="cubic" easing="out">300</scrolltime>
+					<preloaditems>2</preloaditems>
+					<itemlayout width="340" height="230">
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+						</control>
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+						</control>
+						<control type="progress">
+							<left>26</left><top>184</top><width>288</width><height>5</height>
+							<info>ListItem.PercentPlayed</info>
+							<visible>ListItem.IsResumable</visible>
+						</control>
+					</itemlayout>
+					<focusedlayout width="340" height="230">
+						<control type="group">
+							<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="out" center="170,106" condition="Control.HasFocus(9130) + !Skin.HasSetting(reduced_motion)">Conditional</animation>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+							</control>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+							</control>
+							<control type="image">
+								<left>-2</left><top>4</top><width>344</width><height>204</height>
+								<texture border="40" colordiffuse="text">common/focus_ring.png</texture>
+								<visible>Control.HasFocus(9130)</visible>
+							</control>
+						</control>
+					</focusedlayout>
+					<content target="videos">plugin://plugin.video.youtube/kodion/search/query/?q=%D7%9B%D7%90%D7%9F+11+%D7%A4%D7%A8%D7%A7+%D7%9E%D7%9C%D7%90</content>
+				</control>
+			</control>
+			<control type="group" id="9141">
+				<width>1800</width><height>290</height>
+				<control type="label">
+					<left>0</left><top>0</top><width>1740</width><height>50</height>
+					<font>font_heading</font><textcolor>text</textcolor><align>right</align>
+					<label>לילדים</label>
+				</control>
+				<control type="label">
+					<left>0</left><top>8</top><width>600</width><height>40</height>
+					<font>font_small</font><textcolor>dim</textcolor><align>left</align>
+					<label>$INFO[Container(9140).NumItems,, פריטים]</label>
+					<visible>Control.HasFocus(9140)</visible>
+				</control>
+				<include content="Spinner"><param name="left">880</param><param name="top">120</param><param name="size">50</param><param name="visible">Container(9140).IsUpdating</param></include>
+				<control type="label">
+					<left>0</left><top>120</top><width>1740</width><height>50</height>
+					<font>font_body</font><textcolor>dimmer</textcolor><align>center</align>
+					<label>אין כרגע תוכן בשורה הזו</label>
+					<visible>Integer.IsEqual(Container(9140).NumItems,0) + !Container(9140).IsUpdating</visible>
+				</control>
+				<control type="list" id="9140">
+					<left>0</left><top>52</top><width>1800</width><height>230</height>
+					<orientation>horizontal</orientation>
+					<onleft>9020</onleft>
+					<onup>9130</onup><ondown>9150</ondown>
+					<scrolltime tween="cubic" easing="out">300</scrolltime>
+					<preloaditems>2</preloaditems>
+					<itemlayout width="340" height="230">
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+						</control>
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+						</control>
+						<control type="progress">
+							<left>26</left><top>184</top><width>288</width><height>5</height>
+							<info>ListItem.PercentPlayed</info>
+							<visible>ListItem.IsResumable</visible>
+						</control>
+					</itemlayout>
+					<focusedlayout width="340" height="230">
+						<control type="group">
+							<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="out" center="170,106" condition="Control.HasFocus(9140) + !Skin.HasSetting(reduced_motion)">Conditional</animation>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+							</control>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+							</control>
+							<control type="image">
+								<left>-2</left><top>4</top><width>344</width><height>204</height>
+								<texture border="40" colordiffuse="text">common/focus_ring.png</texture>
+								<visible>Control.HasFocus(9140)</visible>
+							</control>
+						</control>
+					</focusedlayout>
+					<content target="videos">plugin://plugin.video.youtube/kodion/search/query/?q=%D7%A9%D7%99%D7%A8%D7%99+%D7%99%D7%9C%D7%93%D7%99%D7%9D+%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA</content>
+				</control>
+			</control>
+			<control type="group" id="9151">
+				<width>1800</width><height>290</height>
+				<control type="label">
+					<left>0</left><top>0</top><width>1740</width><height>50</height>
+					<font>font_heading</font><textcolor>text</textcolor><align>right</align>
+					<label>תיעודי - National Geographic</label>
+				</control>
+				<control type="label">
+					<left>0</left><top>8</top><width>600</width><height>40</height>
+					<font>font_small</font><textcolor>dim</textcolor><align>left</align>
+					<label>$INFO[Container(9150).NumItems,, פריטים]</label>
+					<visible>Control.HasFocus(9150)</visible>
+				</control>
+				<include content="Spinner"><param name="left">880</param><param name="top">120</param><param name="size">50</param><param name="visible">Container(9150).IsUpdating</param></include>
+				<control type="label">
+					<left>0</left><top>120</top><width>1740</width><height>50</height>
+					<font>font_body</font><textcolor>dimmer</textcolor><align>center</align>
+					<label>אין כרגע תוכן בשורה הזו</label>
+					<visible>Integer.IsEqual(Container(9150).NumItems,0) + !Container(9150).IsUpdating</visible>
+				</control>
+				<control type="list" id="9150">
+					<left>0</left><top>52</top><width>1800</width><height>230</height>
+					<orientation>horizontal</orientation>
+					<onleft>9020</onleft>
+					<onup>9140</onup><ondown>9160</ondown>
+					<scrolltime tween="cubic" easing="out">300</scrolltime>
+					<preloaditems>2</preloaditems>
+					<itemlayout width="340" height="230">
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+						</control>
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+						</control>
+						<control type="progress">
+							<left>26</left><top>184</top><width>288</width><height>5</height>
+							<info>ListItem.PercentPlayed</info>
+							<visible>ListItem.IsResumable</visible>
+						</control>
+					</itemlayout>
+					<focusedlayout width="340" height="230">
+						<control type="group">
+							<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="out" center="170,106" condition="Control.HasFocus(9150) + !Skin.HasSetting(reduced_motion)">Conditional</animation>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+							</control>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+							</control>
+							<control type="image">
+								<left>-2</left><top>4</top><width>344</width><height>204</height>
+								<texture border="40" colordiffuse="text">common/focus_ring.png</texture>
+								<visible>Control.HasFocus(9150)</visible>
+							</control>
+						</control>
+					</focusedlayout>
+					<content target="videos">plugin://plugin.video.youtube/channel/UCpVm7bg6pXKo1Pr6k5kxG9A/</content>
+				</control>
+			</control>
+			<control type="group" id="9161">
+				<width>1800</width><height>290</height>
+				<control type="label">
+					<left>0</left><top>0</top><width>1740</width><height>50</height>
+					<font>font_heading</font><textcolor>text</textcolor><align>right</align>
+					<label>טבע מדהים - BBC Earth</label>
+				</control>
+				<control type="label">
+					<left>0</left><top>8</top><width>600</width><height>40</height>
+					<font>font_small</font><textcolor>dim</textcolor><align>left</align>
+					<label>$INFO[Container(9160).NumItems,, פריטים]</label>
+					<visible>Control.HasFocus(9160)</visible>
+				</control>
+				<include content="Spinner"><param name="left">880</param><param name="top">120</param><param name="size">50</param><param name="visible">Container(9160).IsUpdating</param></include>
+				<control type="label">
+					<left>0</left><top>120</top><width>1740</width><height>50</height>
+					<font>font_body</font><textcolor>dimmer</textcolor><align>center</align>
+					<label>אין כרגע תוכן בשורה הזו</label>
+					<visible>Integer.IsEqual(Container(9160).NumItems,0) + !Container(9160).IsUpdating</visible>
+				</control>
+				<control type="list" id="9160">
+					<left>0</left><top>52</top><width>1800</width><height>230</height>
+					<orientation>horizontal</orientation>
+					<onleft>9020</onleft>
+					<onup>9150</onup><ondown>9170</ondown>
+					<scrolltime tween="cubic" easing="out">300</scrolltime>
+					<preloaditems>2</preloaditems>
+					<itemlayout width="340" height="230">
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+						</control>
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+						</control>
+						<control type="progress">
+							<left>26</left><top>184</top><width>288</width><height>5</height>
+							<info>ListItem.PercentPlayed</info>
+							<visible>ListItem.IsResumable</visible>
+						</control>
+					</itemlayout>
+					<focusedlayout width="340" height="230">
+						<control type="group">
+							<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="out" center="170,106" condition="Control.HasFocus(9160) + !Skin.HasSetting(reduced_motion)">Conditional</animation>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+							</control>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+							</control>
+							<control type="image">
+								<left>-2</left><top>4</top><width>344</width><height>204</height>
+								<texture border="40" colordiffuse="text">common/focus_ring.png</texture>
+								<visible>Control.HasFocus(9160)</visible>
+							</control>
+						</control>
+					</focusedlayout>
+					<content target="videos">plugin://plugin.video.youtube/channel/UCwmZiChSryoWQCZMIQezgTg/</content>
+				</control>
+			</control>
+			<control type="group" id="9171">
+				<width>1800</width><height>290</height>
+				<control type="label">
+					<left>0</left><top>0</top><width>1740</width><height>50</height>
+					<font>font_heading</font><textcolor>text</textcolor><align>right</align>
+					<label>מדע - Kurzgesagt</label>
+				</control>
+				<control type="label">
+					<left>0</left><top>8</top><width>600</width><height>40</height>
+					<font>font_small</font><textcolor>dim</textcolor><align>left</align>
+					<label>$INFO[Container(9170).NumItems,, פריטים]</label>
+					<visible>Control.HasFocus(9170)</visible>
+				</control>
+				<include content="Spinner"><param name="left">880</param><param name="top">120</param><param name="size">50</param><param name="visible">Container(9170).IsUpdating</param></include>
+				<control type="label">
+					<left>0</left><top>120</top><width>1740</width><height>50</height>
+					<font>font_body</font><textcolor>dimmer</textcolor><align>center</align>
+					<label>אין כרגע תוכן בשורה הזו</label>
+					<visible>Integer.IsEqual(Container(9170).NumItems,0) + !Container(9170).IsUpdating</visible>
+				</control>
+				<control type="list" id="9170">
+					<left>0</left><top>52</top><width>1800</width><height>230</height>
+					<orientation>horizontal</orientation>
+					<onleft>9020</onleft>
+					<onup>9160</onup><ondown>9180</ondown>
+					<scrolltime tween="cubic" easing="out">300</scrolltime>
+					<preloaditems>2</preloaditems>
+					<itemlayout width="340" height="230">
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+						</control>
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+						</control>
+						<control type="progress">
+							<left>26</left><top>184</top><width>288</width><height>5</height>
+							<info>ListItem.PercentPlayed</info>
+							<visible>ListItem.IsResumable</visible>
+						</control>
+					</itemlayout>
+					<focusedlayout width="340" height="230">
+						<control type="group">
+							<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="out" center="170,106" condition="Control.HasFocus(9170) + !Skin.HasSetting(reduced_motion)">Conditional</animation>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+							</control>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+							</control>
+							<control type="image">
+								<left>-2</left><top>4</top><width>344</width><height>204</height>
+								<texture border="40" colordiffuse="text">common/focus_ring.png</texture>
+								<visible>Control.HasFocus(9170)</visible>
+							</control>
+						</control>
+					</focusedlayout>
+					<content target="videos">plugin://plugin.video.youtube/channel/UCsXVk37bltHxD1rDPwtNM8Q/</content>
+				</control>
+			</control>
+			<control type="group" id="9181">
+				<width>1800</width><height>290</height>
+				<control type="label">
+					<left>0</left><top>0</top><width>1740</width><height>50</height>
+					<font>font_heading</font><textcolor>text</textcolor><align>right</align>
+					<label>בישול</label>
+				</control>
+				<control type="label">
+					<left>0</left><top>8</top><width>600</width><height>40</height>
+					<font>font_small</font><textcolor>dim</textcolor><align>left</align>
+					<label>$INFO[Container(9180).NumItems,, פריטים]</label>
+					<visible>Control.HasFocus(9180)</visible>
+				</control>
+				<include content="Spinner"><param name="left">880</param><param name="top">120</param><param name="size">50</param><param name="visible">Container(9180).IsUpdating</param></include>
+				<control type="label">
+					<left>0</left><top>120</top><width>1740</width><height>50</height>
+					<font>font_body</font><textcolor>dimmer</textcolor><align>center</align>
+					<label>אין כרגע תוכן בשורה הזו</label>
+					<visible>Integer.IsEqual(Container(9180).NumItems,0) + !Container(9180).IsUpdating</visible>
+				</control>
+				<control type="list" id="9180">
+					<left>0</left><top>52</top><width>1800</width><height>230</height>
+					<orientation>horizontal</orientation>
+					<onleft>9020</onleft>
+					<onup>9170</onup><ondown>9190</ondown>
+					<scrolltime tween="cubic" easing="out">300</scrolltime>
+					<preloaditems>2</preloaditems>
+					<itemlayout width="340" height="230">
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+						</control>
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+						</control>
+						<control type="progress">
+							<left>26</left><top>184</top><width>288</width><height>5</height>
+							<info>ListItem.PercentPlayed</info>
+							<visible>ListItem.IsResumable</visible>
+						</control>
+					</itemlayout>
+					<focusedlayout width="340" height="230">
+						<control type="group">
+							<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="out" center="170,106" condition="Control.HasFocus(9180) + !Skin.HasSetting(reduced_motion)">Conditional</animation>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+							</control>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+							</control>
+							<control type="image">
+								<left>-2</left><top>4</top><width>344</width><height>204</height>
+								<texture border="40" colordiffuse="text">common/focus_ring.png</texture>
+								<visible>Control.HasFocus(9180)</visible>
+							</control>
+						</control>
+					</focusedlayout>
+					<content target="videos">plugin://plugin.video.youtube/kodion/search/query/?q=%D7%9E%D7%AA%D7%9B%D7%95%D7%9F+%D7%A7%D7%9C+%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA</content>
+				</control>
+			</control>
+			<control type="group" id="9191">
+				<width>1800</width><height>290</height>
+				<control type="label">
+					<left>0</left><top>0</top><width>1740</width><height>50</height>
+					<font>font_heading</font><textcolor>text</textcolor><align>right</align>
+					<label>סטנדאפ וצחוקים</label>
+				</control>
+				<control type="label">
+					<left>0</left><top>8</top><width>600</width><height>40</height>
+					<font>font_small</font><textcolor>dim</textcolor><align>left</align>
+					<label>$INFO[Container(9190).NumItems,, פריטים]</label>
+					<visible>Control.HasFocus(9190)</visible>
+				</control>
+				<include content="Spinner"><param name="left">880</param><param name="top">120</param><param name="size">50</param><param name="visible">Container(9190).IsUpdating</param></include>
+				<control type="label">
+					<left>0</left><top>120</top><width>1740</width><height>50</height>
+					<font>font_body</font><textcolor>dimmer</textcolor><align>center</align>
+					<label>אין כרגע תוכן בשורה הזו</label>
+					<visible>Integer.IsEqual(Container(9190).NumItems,0) + !Container(9190).IsUpdating</visible>
+				</control>
+				<control type="list" id="9190">
+					<left>0</left><top>52</top><width>1800</width><height>230</height>
+					<orientation>horizontal</orientation>
+					<onleft>9020</onleft>
+					<onup>9180</onup><ondown>9190</ondown>
+					<scrolltime tween="cubic" easing="out">300</scrolltime>
+					<preloaditems>2</preloaditems>
+					<itemlayout width="340" height="230">
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+						</control>
+						<control type="image">
+							<left>10</left><top>16</top><width>320</width><height>180</height>
+							<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+						</control>
+						<control type="progress">
+							<left>26</left><top>184</top><width>288</width><height>5</height>
+							<info>ListItem.PercentPlayed</info>
+							<visible>ListItem.IsResumable</visible>
+						</control>
+					</itemlayout>
+					<focusedlayout width="340" height="230">
+						<control type="group">
+							<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="out" center="170,106" condition="Control.HasFocus(9190) + !Skin.HasSetting(reduced_motion)">Conditional</animation>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture border="16" colordiffuse="FF1F1F1F">common/panel_sm.png</texture>
+							</control>
+							<control type="image">
+								<left>10</left><top>16</top><width>320</width><height>180</height>
+								<texture background="true" diffuse="masks/mask_16x9.png">$VAR[ThumbVar]</texture>
+								<aspectratio scalediffuse="false">scale</aspectratio>
+							</control>
+							<control type="image">
+								<left>-2</left><top>4</top><width>344</width><height>204</height>
+								<texture border="40" colordiffuse="text">common/focus_ring.png</texture>
+								<visible>Control.HasFocus(9190)</visible>
+							</control>
+						</control>
+					</focusedlayout>
+					<content target="videos">plugin://plugin.video.youtube/kodion/search/query/?q=%D7%A1%D7%98%D7%A0%D7%93%D7%90%D7%A4+%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99</content>
+				</control>
+			</control>
+		</control>
+
+		<!-- ============ SIDE NAV (left) ============ -->
+		<control type="image">
+			<left>0</left><top>0</top><width>120</width><height>1080</height>
+			<texture colordiffuse="E6000000">common/white.png</texture>
+		</control>
+		<control type="image">
+			<left>0</left><top>0</top><width>560</width><height>1080</height>
+			<texture colordiffuse="F2000000">common/grad_h.png</texture>
+			<visible>ControlGroup(9020).HasFocus</visible>
+			<animation effect="fade" time="200">VisibleChange</animation>
+		</control>
+		<control type="label">
+			<left>18</left><top>40</top><width>90</width><height>80</height>
+			<font>font_huge</font><textcolor>accent</textcolor><align>center</align>
+			<label>M</label>
+		</control>
+		<control type="grouplist" id="9020">
+			<left>0</left><top>222</top><width>120</width><height>760</height>
+			<orientation>vertical</orientation><itemgap>8</itemgap>
+			<onright>9100</onright>
+			<control type="group">
+				<width>120</width><height>96</height>
+				<control type="button" id="9021">
+					<width>120</width><height>96</height><label></label>
+					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
+					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
+					<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?action=newsearch",return)</onclick>
+					<onright>9100</onright>
+				</control>
+				<control type="image">
+					<left>30</left><top>18</top><width>60</width><height>60</height>
+					<texture colordiffuse="accent">common/circle.png</texture>
+					<visible>Control.HasFocus(9021)</visible>
+				</control>
+				<control type="image">
+					<left>42</left><top>30</top><width>36</width><height>36</height>
+					<texture colordiffuse="text">icons/search.png</texture>
+				</control>
+			</control>
+			<control type="group">
+				<width>120</width><height>96</height>
+				<control type="button" id="9022">
+					<width>120</width><height>96</height><label></label>
+					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
+					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
+					<onclick>SetFocus(9100)</onclick>
+					<onright>9100</onright>
+				</control>
+				<control type="image">
+					<left>30</left><top>18</top><width>60</width><height>60</height>
+					<texture colordiffuse="accent">common/circle.png</texture>
+					<visible>Control.HasFocus(9022)</visible>
+				</control>
+				<control type="image">
+					<left>42</left><top>30</top><width>36</width><height>36</height>
+					<texture colordiffuse="text">icons/home.png</texture>
+				</control>
+			</control>
+			<control type="group">
+				<width>120</width><height>96</height>
+				<control type="button" id="9023">
+					<width>120</width><height>96</height><label></label>
+					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
+					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
+					<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/",return)</onclick>
+					<onright>9100</onright>
+				</control>
+				<control type="image">
+					<left>30</left><top>18</top><width>60</width><height>60</height>
+					<texture colordiffuse="accent">common/circle.png</texture>
+					<visible>Control.HasFocus(9023)</visible>
+				</control>
+				<control type="image">
+					<left>42</left><top>30</top><width>36</width><height>36</height>
+					<texture colordiffuse="text">icons/list.png</texture>
+				</control>
+			</control>
+			<control type="group">
+				<width>120</width><height>96</height>
+				<control type="button" id="9024">
+					<width>120</width><height>96</height><label></label>
+					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
+					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
+					<onclick>ActivateWindow(Favourites)</onclick>
+					<onright>9100</onright>
+				</control>
+				<control type="image">
+					<left>30</left><top>18</top><width>60</width><height>60</height>
+					<texture colordiffuse="accent">common/circle.png</texture>
+					<visible>Control.HasFocus(9024)</visible>
+				</control>
+				<control type="image">
+					<left>42</left><top>30</top><width>36</width><height>36</height>
+					<texture colordiffuse="text">icons/star.png</texture>
+				</control>
+			</control>
+			<control type="group">
+				<width>120</width><height>96</height>
+				<control type="button" id="9025">
+					<width>120</width><height>96</height><label></label>
+					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
+					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
+					<onclick>ActivateWindow(SkinSettings)</onclick>
+					<onright>9100</onright>
+				</control>
+				<control type="image">
+					<left>30</left><top>18</top><width>60</width><height>60</height>
+					<texture colordiffuse="accent">common/circle.png</texture>
+					<visible>Control.HasFocus(9025)</visible>
+				</control>
+				<control type="image">
+					<left>42</left><top>30</top><width>36</width><height>36</height>
+					<texture colordiffuse="text">icons/sliders.png</texture>
+				</control>
+			</control>
+			<control type="group">
+				<width>120</width><height>96</height>
+				<control type="button" id="9026">
+					<width>120</width><height>96</height><label></label>
+					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
+					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
+					<onclick>ActivateWindow(Settings)</onclick>
+					<onright>9100</onright>
+				</control>
+				<control type="image">
+					<left>30</left><top>18</top><width>60</width><height>60</height>
+					<texture colordiffuse="accent">common/circle.png</texture>
+					<visible>Control.HasFocus(9026)</visible>
+				</control>
+				<control type="image">
+					<left>42</left><top>30</top><width>36</width><height>36</height>
+					<texture colordiffuse="text">icons/settings.png</texture>
+				</control>
+			</control>
+			<control type="group">
+				<width>120</width><height>96</height>
+				<control type="button" id="9027">
+					<width>120</width><height>96</height><label></label>
+					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
+					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
+					<onclick>ActivateWindow(ShutdownMenu)</onclick>
+					<onright>9100</onright>
+				</control>
+				<control type="image">
+					<left>30</left><top>18</top><width>60</width><height>60</height>
+					<texture colordiffuse="accent">common/circle.png</texture>
+					<visible>Control.HasFocus(9027)</visible>
+				</control>
+				<control type="image">
+					<left>42</left><top>30</top><width>36</width><height>36</height>
+					<texture colordiffuse="text">icons/power.png</texture>
+				</control>
+			</control>
+		</control>
+		<control type="label">
+			<left>130</left><top>240</top><width>300</width><height>60</height>
+			<font>font_body_bold</font><textcolor>text</textcolor><align>left</align><aligny>center</aligny>
+			<label>חיפוש</label>
+			<visible>Control.HasFocus(9021)</visible>
+			<animation effect="fade" start="0" end="100" time="150">Visible</animation>
+		</control>
+		<control type="label">
+			<left>130</left><top>344</top><width>300</width><height>60</height>
+			<font>font_body_bold</font><textcolor>text</textcolor><align>left</align><aligny>center</aligny>
+			<label>בית</label>
+			<visible>Control.HasFocus(9022)</visible>
+			<animation effect="fade" start="0" end="100" time="150">Visible</animation>
+		</control>
+		<control type="label">
+			<left>130</left><top>448</top><width>300</width><height>60</height>
+			<font>font_body_bold</font><textcolor>text</textcolor><align>left</align><aligny>center</aligny>
+			<label>קטגוריות</label>
+			<visible>Control.HasFocus(9023)</visible>
+			<animation effect="fade" start="0" end="100" time="150">Visible</animation>
+		</control>
+		<control type="label">
+			<left>130</left><top>552</top><width>300</width><height>60</height>
+			<font>font_body_bold</font><textcolor>text</textcolor><align>left</align><aligny>center</aligny>
+			<label>מועדפים</label>
+			<visible>Control.HasFocus(9024)</visible>
+			<animation effect="fade" start="0" end="100" time="150">Visible</animation>
+		</control>
+		<control type="label">
+			<left>130</left><top>656</top><width>300</width><height>60</height>
+			<font>font_body_bold</font><textcolor>text</textcolor><align>left</align><aligny>center</aligny>
+			<label>הסקין שלי</label>
+			<visible>Control.HasFocus(9025)</visible>
+			<animation effect="fade" start="0" end="100" time="150">Visible</animation>
+		</control>
+		<control type="label">
+			<left>130</left><top>760</top><width>300</width><height>60</height>
+			<font>font_body_bold</font><textcolor>text</textcolor><align>left</align><aligny>center</aligny>
+			<label>הגדרות</label>
+			<visible>Control.HasFocus(9026)</visible>
+			<animation effect="fade" start="0" end="100" time="150">Visible</animation>
+		</control>
+		<control type="label">
+			<left>130</left><top>864</top><width>300</width><height>60</height>
+			<font>font_body_bold</font><textcolor>text</textcolor><align>left</align><aligny>center</aligny>
+			<label>יציאה</label>
+			<visible>Control.HasFocus(9027)</visible>
+			<animation effect="fade" start="0" end="100" time="150">Visible</animation>
+		</control>
+	</controls>
+</window>

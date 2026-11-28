@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">11</defaultcontrol>
+	<controls>
+
+<control type="group">
+	<left>560</left><top>820</top><width>800</width><height>200</height>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">800</param><param name="height">200</param><param name="color">panel</param></include>
+	<control type="label" id="10"><left>40</left><top>20</top><width>720</width><height>50</height><font>font_body_bold</font></control>
+	<control type="label" id="12"><left>40</left><top>20</top><width>720</width><height>50</height><font>font_body</font><textcolor>accent</textcolor><align>left</align></control>
+	<control type="slider" id="11">
+		<left>40</left><top>110</top><width>720</width><height>30</height>
+		<texturesliderbar border="15" colordiffuse="30FFFFFF">common/pill.png</texturesliderbar>
+		<textureslidernib colordiffuse="text">common/circle.png</textureslidernib>
+		<textureslidernibfocus colordiffuse="accent">common/circle.png</textureslidernibfocus>
+	</control>
+</control>
+	</controls>
+</window>

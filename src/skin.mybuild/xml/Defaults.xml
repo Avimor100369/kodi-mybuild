@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<includes>
+	<default type="button">
+		<font>font_body_bold</font>
+		<textcolor>text</textcolor>
+		<focusedcolor>FFFFFFFF</focusedcolor>
+		<disabledcolor>dimmer</disabledcolor>
+		<align>center</align>
+		<aligny>center</aligny>
+		<textoffsetx>30</textoffsetx>
+		<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>
+		<texturenofocus border="16" colordiffuse="row">common/panel_sm.png</texturenofocus>
+		<pulseonselect>false</pulseonselect>
+	</default>
+	<default type="togglebutton">
+		<font>font_body_bold</font>
+		<textcolor>text</textcolor>
+		<focusedcolor>FFFFFFFF</focusedcolor>
+		<align>center</align>
+		<aligny>center</aligny>
+		<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>
+		<texturenofocus border="16" colordiffuse="row">common/panel_sm.png</texturenofocus>
+		<alttexturefocus border="16" colordiffuse="accent">common/panel_sm.png</alttexturefocus>
+		<alttexturenofocus border="16" colordiffuse="row">common/panel_sm.png</alttexturenofocus>
+	</default>
+	<default type="radiobutton">
+		<font>font_body</font>
+		<textcolor>text</textcolor>
+		<focusedcolor>FFFFFFFF</focusedcolor>
+		<align>right</align>
+		<aligny>center</aligny>
+		<textoffsetx>30</textoffsetx>
+		<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>
+		<texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus>
+		<textureradioonfocus colordiffuse="FFFFFFFF">icons/toggle_on.png</textureradioonfocus>
+		<textureradioonnofocus colordiffuse="accent">icons/toggle_on.png</textureradioonnofocus>
+		<textureradiooffocus colordiffuse="FFFFFFFF">icons/toggle_off.png</textureradiooffocus>
+		<textureradiooffnofocus colordiffuse="dim">icons/toggle_off.png</textureradiooffnofocus>
+		<radioposx>30</radioposx>
+		<radiowidth>64</radiowidth>
+		<radioheight>64</radioheight>
+	</default>
+	<default type="spincontrolex">
+		<font>font_body</font>
+		<textcolor>text</textcolor>
+		<focusedcolor>FFFFFFFF</focusedcolor>
+		<align>right</align>
+		<aligny>center</aligny>
+		<textoffsetx>30</textoffsetx>
+		<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>
+		<texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus>
+		<textureup colordiffuse="dim">icons/arrow_right.png</textureup>
+		<textureupfocus colordiffuse="FFFFFFFF">icons/arrow_right.png</textureupfocus>
+		<texturedown colordiffuse="dim">icons/arrow_left.png</texturedown>
+		<texturedownfocus colordiffuse="FFFFFFFF">icons/arrow_left.png</texturedownfocus>
+		<spinposx>30</spinposx>
+		<spinwidth>36</spinwidth>
+		<spinheight>36</spinheight>
+		<spincolor>dim</spincolor>
+	</default>
+	<default type="edit">
+		<font>font_body</font>
+		<textcolor>text</textcolor>
+		<focusedcolor>FFFFFFFF</focusedcolor>
+		<align>right</align>
+		<aligny>center</aligny>
+		<textoffsetx>30</textoffsetx>
+		<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>
+		<texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus>
+	</default>
+	<default type="sliderex">
+		<font>font_body</font>
+		<textcolor>text</textcolor>
+		<focusedcolor>FFFFFFFF</focusedcolor>
+		<align>right</align>
+		<textoffsetx>30</textoffsetx>
+		<sliderwidth>360</sliderwidth>
+		<sliderheight>14</sliderheight>
+		<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>
+		<texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus>
+		<texturesliderbar border="7" colordiffuse="row">common/pill.png</texturesliderbar>
+		<textureslidernib colordiffuse="text">common/circle.png</textureslidernib>
+		<textureslidernibfocus colordiffuse="FFFFFFFF">common/circle.png</textureslidernibfocus>
+	</default>
+	<default type="slider">
+		<texturesliderbar border="7" colordiffuse="row">common/pill.png</texturesliderbar>
+		<textureslidernib colordiffuse="text">common/circle.png</textureslidernib>
+		<textureslidernibfocus colordiffuse="accent">common/circle.png</textureslidernibfocus>
+	</default>
+	<default type="colorbutton">
+		<font>font_body</font>
+		<textcolor>text</textcolor>
+		<focusedcolor>FFFFFFFF</focusedcolor>
+		<align>right</align>
+		<aligny>center</aligny>
+		<textoffsetx>30</textoffsetx>
+		<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>
+		<texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus>
+		<texturecolormask>common/circle.png</texturecolormask>
+		<texturecolordisabledmask>common/circle.png</texturecolordisabledmask>
+		<colorwidth>40</colorwidth>
+		<colorheight>40</colorheight>
+		<colorposx>30</colorposx>
+	</default>
+	<default type="progress">
+		<texturebg border="3" colordiffuse="40FFFFFF">common/pill.png</texturebg>
+		<midtexture border="3" colordiffuse="accent">common/pill.png</midtexture>
+		<lefttexture/>
+		<righttexture/>
+	</default>
+	<default type="label">
+		<font>font_body</font>
+		<textcolor>text</textcolor>
+		<align>right</align>
+	</default>
+	<default type="fadelabel">
+		<font>font_body</font>
+		<textcolor>text</textcolor>
+		<align>right</align>
+	</default>
+	<default type="textbox">
+		<font>font_body</font>
+		<textcolor>text</textcolor>
+		<align>right</align>
+	</default>
+	<default type="scrollbar">
+		<width>8</width>
+		<texturesliderbackground border="4" colordiffuse="20FFFFFF">common/pill.png</texturesliderbackground>
+		<texturesliderbar border="4" colordiffuse="50FFFFFF">common/pill.png</texturesliderbar>
+		<texturesliderbarfocus border="4" colordiffuse="accent">common/pill.png</texturesliderbarfocus>
+		<showonepage>false</showonepage>
+		<orientation>vertical</orientation>
+	</default>
+	<default type="list">
+		<scrolltime tween="cubic" easing="out">250</scrolltime>
+	</default>
+	<default type="panel">
+		<scrolltime tween="cubic" easing="out">250</scrolltime>
+	</default>
+</includes>

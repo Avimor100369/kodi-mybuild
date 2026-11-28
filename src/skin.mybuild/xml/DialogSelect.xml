@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">3</defaultcontrol>
+	<include>DialogPop</include>
+	<controls>
+
+<include>DialogShade</include>
+<control type="group">
+	<left>400</left><top>110</top><width>1120</width><height>860</height>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">1120</param><param name="height">860</param><param name="color">panel</param></include>
+	<control type="label" id="1">
+	<left>50</left><top>30</top><width>820</width><height>56</height>
+	<font>font_heading</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+	<label></label>
+</control>
+<control type="image">
+	<left>50</left><top>96</top><width>820</width><height>2</height>
+	<texture colordiffuse="20FFFFFF">common/white.png</texture>
+</control>
+	<control type="label" id="2">
+		<left>50</left><top>30</top><width>400</width><height>56</height>
+		<font>font_small</font><textcolor>dimmer</textcolor><align>left</align><aligny>center</aligny>
+	</control>
+	<control type="list" id="3">
+	<left>50</left><top>110</top><width>820</width><height>720</height>
+	<onup>3</onup><ondown>3</ondown><onleft>9000</onleft><onright>9000</onright>
+	<pagecontrol>31</pagecontrol>
+	<itemlayout height="84" width="820">
+	
+	<control type="label">
+		<left>90</left><top>0</top><width>700</width><height>84</height>
+		<font>font_body</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+		<label>$INFO[ListItem.Label]</label>
+	</control>
+	
+	<control type="image">
+		<left>30</left><top>22</top><width>40</width><height>40</height>
+		<texture colordiffuse="accent">icons/check.png</texture>
+		<visible>ListItem.IsSelected</visible>
+	</control></itemlayout>
+	<focusedlayout height="84" width="820"><control type="image"><width>820</width><height>80</height>
+		<texture border="16" colordiffuse="accent">common/panel_sm.png</texture><visible>Control.HasFocus(3)</visible></control>
+	
+	<control type="label">
+		<left>90</left><top>0</top><width>700</width><height>84</height>
+		<font>font_body_bold</font><textcolor>FFFFFFFF</textcolor><align>right</align><aligny>center</aligny>
+		<label>$INFO[ListItem.Label]</label>
+	</control>
+	
+	<control type="image">
+		<left>30</left><top>22</top><width>40</width><height>40</height>
+		<texture colordiffuse="FFFFFFFF">icons/check.png</texture>
+		<visible>ListItem.IsSelected</visible>
+	</control></focusedlayout>
+</control>
+	<control type="list" id="6">
+	<left>50</left><top>110</top><width>820</width><height>720</height>
+	<onup>6</onup><ondown>6</ondown><onleft>9000</onleft><onright>9000</onright>
+	<pagecontrol>61</pagecontrol>
+	<itemlayout height="84" width="820">
+	<control type="image">
+		<left>740</left><top>12</top><width>60</width><height>60</height>
+		<texture background="true" diffuse="masks/mask_square.png">$INFO[ListItem.Icon]</texture>
+		<aspectratio>keep</aspectratio>
+	</control>
+	<control type="label">
+		<left>90</left><top>8</top><width>620</width><height>46</height>
+		<font>font_body</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+		<label>$INFO[ListItem.Label]</label>
+	</control>
+	<control type="label">
+		<left>40</left><top>48</top><width>670</width><height>30</height>
+		<font>font_tiny</font><textcolor>dimmer</textcolor><align>right</align>
+		<label>$INFO[ListItem.Label2]</label>
+	</control>
+	<control type="image">
+		<left>30</left><top>22</top><width>40</width><height>40</height>
+		<texture colordiffuse="accent">icons/check.png</texture>
+		<visible>ListItem.IsSelected</visible>
+	</control></itemlayout>
+	<focusedlayout height="84" width="820"><control type="image"><width>820</width><height>80</height>
+		<texture border="16" colordiffuse="accent">common/panel_sm.png</texture><visible>Control.HasFocus(6)</visible></control>
+	<control type="image">
+		<left>740</left><top>12</top><width>60</width><height>60</height>
+		<texture background="true" diffuse="masks/mask_square.png">$INFO[ListItem.Icon]</texture>
+		<aspectratio>keep</aspectratio>
+	</control>
+	<control type="label">
+		<left>90</left><top>8</top><width>620</width><height>46</height>
+		<font>font_body_bold</font><textcolor>FFFFFFFF</textcolor><align>right</align><aligny>center</aligny>
+		<label>$INFO[ListItem.Label]</label>
+	</control>
+	<control type="label">
+		<left>40</left><top>48</top><width>670</width><height>30</height>
+		<font>font_tiny</font><textcolor>FFEEEEEE</textcolor><align>right</align>
+		<label>$INFO[ListItem.Label2]</label>
+	</control>
+	<control type="image">
+		<left>30</left><top>22</top><width>40</width><height>40</height>
+		<texture colordiffuse="FFFFFFFF">icons/check.png</texture>
+		<visible>ListItem.IsSelected</visible>
+	</control></focusedlayout>
+</control>
+	<control type="scrollbar" id="31"><left>895</left><top>110</top><height>700</height><visible>Control.IsVisible(3)</visible></control>
+	<control type="scrollbar" id="61"><left>895</left><top>110</top><height>700</height><visible>Control.IsVisible(6)</visible></control>
+	<control type="grouplist" id="9000">
+		<left>920</left><top>110</top><width>170</width><height>500</height>
+		<orientation>vertical</orientation><itemgap>16</itemgap>
+		<onleft>3</onleft><onleft>6</onleft><onright>3</onright><onright>6</onright>
+		<control type="button" id="5"><width>170</width><height>72</height><font>font_small_bold</font><label>אישור</label></control>
+		<control type="button" id="7"><width>170</width><height>72</height><font>font_small_bold</font><label>ביטול</label></control>
+		<control type="button" id="8"><width>170</width><height>72</height><font>font_small_bold</font><label></label></control>
+	</control>
+</control>
+	</controls>
+</window>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">10</defaultcontrol>
+	<include>DialogPop</include>
+	<controls>
+
+<include>DialogShade</include>
+<control type="group">
+	<left>460</left><top>320</top><width>1000</width><height>440</height>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">1000</param><param name="height">440</param><param name="color">panel</param></include>
+	<control type="label" id="1">
+	<left>50</left><top>30</top><width>900</width><height>56</height>
+	<font>font_heading</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+	<label></label>
+</control>
+<control type="image">
+	<left>50</left><top>96</top><width>900</width><height>2</height>
+	<texture colordiffuse="20FFFFFF">common/white.png</texture>
+</control>
+	<control type="textbox" id="9">
+		<left>50</left><top>120</top><width>900</width><height>150</height>
+		<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+	</control>
+	<control type="progress" id="20">
+		<left>50</left><top>290</top><width>900</width><height>14</height>
+		<texturebg border="7" colordiffuse="30FFFFFF">common/pill.png</texturebg>
+		<midtexture border="7" colordiffuse="accent">common/pill.png</midtexture>
+	</control>
+	<control type="grouplist" id="9000">
+		<left>50</left><top>334</top><width>900</width><height>76</height>
+		<orientation>horizontal</orientation><align>center</align>
+		<control type="button" id="10"><width>260</width><height>76</height><label>ביטול</label></control>
+	</control>
+</control>
+	</controls>
+</window>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">602</defaultcontrol>
+	<controls>
+
+<control type="group">
+	<animation effect="slide" start="0,200" end="0,0" time="260" tween="cubic" easing="out">WindowOpen</animation>
+	<animation effect="slide" start="0,0" end="0,200" time="200" tween="cubic" easing="in">WindowClose</animation>
+	<control type="image">
+		<left>0</left><top>560</top><width>1920</width><height>520</height>
+		<texture colordiffuse="FA000000">common/grad_v.png</texture>
+	</control>
+	
+<control type="image">
+	<left>0</left><top>620</top><width>1920</width><height>460</height>
+	<texture colordiffuse="F2000000">common/grad_v.png</texture>
+</control>
+<control type="label">
+	<left>80</left><top>650</top><width>1760</width><height>70</height>
+	<font>font_title</font><align>right</align>
+	<label>$INFO[VideoPlayer.Title]</label>
+</control>
+<control type="label">
+	<left>80</left><top>720</top><width>1760</width><height>40</height>
+	<font>font_small</font><textcolor>dim</textcolor><align>right</align>
+	<label>$INFO[VideoPlayer.TVShowTitle,, ]$INFO[VideoPlayer.Year]$INFO[Player.FinishTime,  •  מסתיים ב-]</label>
+</control>
+<control type="progress">
+	<left>80</left><top>780</top><width>1760</width><height>12</height>
+	<texturebg border="6" colordiffuse="30FFFFFF">common/pill.png</texturebg>
+	<midtexture border="6" colordiffuse="60FFFFFF">common/pill.png</midtexture>
+	<info>Player.ProgressCache</info>
+</control>
+<control type="progress">
+	<left>80</left><top>780</top><width>1760</width><height>12</height>
+	<texturebg/>
+	<midtexture border="6" colordiffuse="accent">common/pill.png</midtexture>
+	<info>Player.Progress</info>
+</control>
+<control type="label">
+	<left>80</left><top>804</top><width>400</width><height>40</height>
+	<font>font_small_bold</font><align>left</align>
+	<label>$INFO[Player.Time]</label>
+</control>
+<control type="label">
+	<left>1440</left><top>804</top><width>400</width><height>40</height>
+	<font>font_small</font><textcolor>dim</textcolor><align>right</align>
+	<label>$INFO[Player.Duration]</label>
+</control>
+	<control type="grouplist" id="100">
+		<left>80</left><top>900</top><width>1760</width><height>100</height>
+		<orientation>horizontal</orientation><align>center</align><itemgap>20</itemgap>
+		<include content="IconButton"><param name="id">600</param><param name="icon">icons/prev.png</param>
+	<param name="onclick">PlayerControl(Previous)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
+	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">601</param><param name="icon">icons/rew.png</param>
+	<param name="onclick">Seek(-30)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
+	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">602</param><param name="icon">$VAR[PlayPauseIcon]</param>
+	<param name="onclick">PlayerControl(Play)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
+	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">603</param><param name="icon">icons/ff.png</param>
+	<param name="onclick">Seek(30)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
+	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">604</param><param name="icon">icons/next.png</param>
+	<param name="onclick">PlayerControl(Next)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
+	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">605</param><param name="icon">icons/subtitles.png</param>
+	<param name="onclick">ActivateWindow(osdsubtitlesettings)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
+	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">606</param><param name="icon">icons/audio.png</param>
+	<param name="onclick">ActivateWindow(osdaudiosettings)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
+	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">607</param><param name="icon">icons/sliders.png</param>
+	<param name="onclick">ActivateWindow(osdvideosettings)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
+	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">608</param><param name="icon">icons/stop.png</param>
+	<param name="onclick">PlayerControl(Stop)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
+	<param name="iconleft">22</param><param name="icontop">22</param></include>
+	</control>
+</control>
+	</controls>
+</window>

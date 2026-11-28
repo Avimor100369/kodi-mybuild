@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+
+<control type="group">
+	<left>60</left><top>40</top><width>620</width><height>140</height>
+	<animation effect="slide" start="-700,0" end="0,0" time="300" tween="cubic" easing="out">WindowOpen</animation>
+	<animation effect="slide" start="0,0" end="-700,0" time="250" tween="cubic" easing="in">WindowClose</animation>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">620</param><param name="height">140</param><param name="color">panel</param></include>
+	<control type="label" id="30">
+		<left>30</left><top>18</top><width>560</width><height>40</height>
+		<font>font_body_bold</font><align>right</align>
+	</control>
+	<control type="label" id="31">
+		<left>30</left><top>58</top><width>560</width><height>36</height>
+		<font>font_small</font><textcolor>dim</textcolor><align>right</align>
+	</control>
+	<control type="progress" id="32">
+		<left>30</left><top>104</top><width>560</width><height>10</height>
+		<texturebg border="5" colordiffuse="30FFFFFF">common/pill.png</texturebg>
+		<midtexture border="5" colordiffuse="accent">common/pill.png</midtexture>
+	</control>
+</control>
+	</controls>
+</window>

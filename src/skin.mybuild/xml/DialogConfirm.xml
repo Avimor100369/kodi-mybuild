@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">11</defaultcontrol>
+	<include>DialogPop</include>
+	<controls>
+
+<include>DialogShade</include>
+<control type="group">
+	<left>460</left><top>300</top><width>1000</width><height>480</height>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">1000</param><param name="height">480</param><param name="color">panel</param></include>
+	<control type="label" id="1">
+	<left>50</left><top>30</top><width>900</width><height>56</height>
+	<font>font_heading</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+	<label></label>
+</control>
+<control type="image">
+	<left>50</left><top>96</top><width>900</width><height>2</height>
+	<texture colordiffuse="20FFFFFF">common/white.png</texture>
+</control>
+	<control type="textbox" id="9">
+		<left>50</left><top>120</top><width>900</width><height>220</height>
+		<font>font_body</font><textcolor>dim</textcolor><align>right</align>
+		<autoscroll delay="5000" time="2000" repeat="6000">true</autoscroll>
+	</control>
+	<control type="grouplist" id="9000">
+		<left>50</left><top>370</top><width>900</width><height>76</height>
+		<orientation>horizontal</orientation><align>center</align><itemgap>20</itemgap>
+		<control type="button" id="11"><width>260</width><height>76</height><label>כן</label></control>
+		<control type="button" id="10"><width>260</width><height>76</height><label>לא</label></control>
+		<control type="button" id="12"><width>260</width><height>76</height><label></label></control>
+	</control>
+</control>
+	</controls>
+</window>

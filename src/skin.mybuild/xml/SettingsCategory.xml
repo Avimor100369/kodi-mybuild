@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">3</defaultcontrol>
+	<include>FadeWindow</include>
+	<controls>
+
+<include>GlobalBackground</include>
+<include content="WindowHeader"><param name="title">הגדרות  ›  $INFO[System.CurrentWindow]</param></include>
+<control type="group">
+	<include content="Panel"><param name="left">60</param><param name="top">170</param><param name="width">1800</param><param name="height">870</param><param name="color">panel_glass</param></include>
+	<control type="grouplist" id="3">
+		<left>1440</left><top>200</top><width>390</width><height>800</height>
+		<itemgap>8</itemgap><onleft>5</onleft><onright>5</onright>
+	</control>
+	<control type="image">
+		<left>1410</left><top>200</top><width>2</width><height>810</height>
+		<texture colordiffuse="20FFFFFF">common/white.png</texture>
+	</control>
+	<control type="grouplist" id="5">
+		<left>100</left><top>200</top><width>1270</width><height>700</height>
+		<itemgap>4</itemgap><pagecontrol>60</pagecontrol>
+		<onup>5</onup><ondown>5</ondown><onleft>3</onleft><onright>3</onright>
+	</control>
+	<control type="scrollbar" id="60"><left>84</left><top>200</top><height>700</height></control>
+	<control type="textbox" id="6">
+		<left>100</left><top>920</top><width>1270</width><height>100</height>
+		<font>font_small</font><textcolor>dimmer</textcolor><align>right</align>
+	</control>
+	<control type="button" id="20">
+		<left>100</left><top>120</top><width>360</width><height>60</height>
+		<font>font_small_bold</font><label>רמת הגדרות: $INFO[Control.GetLabel(20)]</label>
+		<visible>false</visible>
+	</control>
+	<control type="label" id="2"><visible>false</visible></control>
+	<control type="group">
+		<visible>false</visible>
+		
+<control type="button" id="7"><width>1270</width><height>80</height><align>right</align><font>font_body</font>
+	<texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control>
+<control type="radiobutton" id="8"><width>1270</width><height>80</height></control>
+<control type="spincontrolex" id="9"><width>1270</width><height>80</height></control>
+<control type="button" id="10"><width>390</width><height>76</height><align>right</align><textoffsetx>30</textoffsetx>
+	<font>font_body</font><texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control>
+<control type="image" id="11"><width>1270</width><height>2</height><texture colordiffuse="20FFFFFF">common/white.png</texture></control>
+<control type="edit" id="12"><width>1270</width><height>80</height></control>
+<control type="sliderex" id="13"><width>1270</width><height>80</height></control>
+<control type="label" id="14"><width>1270</width><height>56</height><font>font_small_bold</font><textcolor>accent</textcolor><align>right</align><aligny>bottom</aligny></control>
+<control type="colorbutton" id="15"><width>1270</width><height>80</height></control>
+	</control>
+</control>
+	</controls>
+</window>

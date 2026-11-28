@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colors>
+	<color name="accent">FFE50914</color>
+	<color name="accent2">FFB20710</color>
+	<color name="accent_dim">55E50914</color>
+	<color name="bg">FF000000</color>
+	<color name="panel">F2181818</color>
+	<color name="panel_light">FF2A2A2A</color>
+	<color name="panel_glass">CC141414</color>
+	<color name="row">33FFFFFF</color>
+	<color name="text">FFFFFFFF</color>
+	<color name="dim">FFB3B3B3</color>
+	<color name="dimmer">FF777777</color>
+	<color name="black">FF000000</color>
+	<color name="shade">D9000000</color>
+	<color name="shade_light">66000000</color>
+	<color name="good">FF34D399</color>
+	<color name="warn">FFFBBF24</color>
+	<color name="invisible">00FFFFFF</color>
+</colors>

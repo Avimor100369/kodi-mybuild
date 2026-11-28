@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">9000</defaultcontrol>
+	<include>DialogPop</include>
+	<controls>
+
+<include>DialogShade</include>
+<control type="group">
+	<left>660</left><top>300</top><width>600</width><height>480</height>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">600</param><param name="height">480</param><param name="color">panel</param></include>
+	<control type="label">
+	<left>50</left><top>26</top><width>500</width><height>56</height>
+	<font>font_heading</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+	<label>יציאה</label>
+</control>
+<control type="image">
+	<left>50</left><top>92</top><width>500</width><height>2</height>
+	<texture colordiffuse="20FFFFFF">common/white.png</texture>
+</control>
+	<control type="grouplist" id="9000">
+		<left>50</left><top>120</top><width>500</width><height>330</height><itemgap>12</itemgap>
+		<control type="button" id="9001"><width>500</width><height>80</height><label>יציאה מ-Kodi</label><onclick>Quit</onclick></control>
+		<control type="button" id="9002"><width>500</width><height>80</height><label>טעינה מחדש של המסך</label><onclick>ReloadSkin()</onclick></control>
+		<control type="button" id="9003"><width>500</width><height>80</height><label>ביטול</label><onclick>Back</onclick></control>
+	</control>
+</control>
+	</controls>
+</window>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">450</defaultcontrol>
+	<include>DialogPop</include>
+	<controls>
+
+<include>DialogShade</include>
+<control type="group">
+	<left>460</left><top>110</top><width>1000</width><height>860</height>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">1000</param><param name="height">860</param><param name="color">panel</param></include>
+	<control type="label">
+	<left>50</left><top>26</top><width>900</width><height>56</height>
+	<font>font_heading</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+	<label>מועדפים</label>
+</control>
+<control type="image">
+	<left>50</left><top>92</top><width>900</width><height>2</height>
+	<texture colordiffuse="20FFFFFF">common/white.png</texture>
+</control>
+	<control type="list" id="450">
+	<left>50</left><top>120</top><width>900</width><height>700</height>
+	<itemlayout height="80" width="900">
+	<control type="image">
+		<left>830</left><top>14</top><width>48</width><height>48</height>
+		<texture background="true">$INFO[ListItem.Icon]</texture><aspectratio>keep</aspectratio>
+	</control>
+	<control type="label">
+		<left>30</left><top>0</top><width>780</width><height>76</height>
+		<font>font_body</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+		<label>$INFO[ListItem.Label]</label>
+	</control></itemlayout>
+	<focusedlayout height="80" width="900"><control type="image"><width>900</width><height>76</height><texture border="16" colordiffuse="accent">common/panel_sm.png</texture><visible>Control.HasFocus(450)</visible></control>
+	<control type="image">
+		<left>830</left><top>14</top><width>48</width><height>48</height>
+		<texture background="true">$INFO[ListItem.Icon]</texture><aspectratio>keep</aspectratio>
+	</control>
+	<control type="label">
+		<left>30</left><top>0</top><width>780</width><height>76</height>
+		<font>font_body_bold</font><textcolor>FFFFFFFF</textcolor><align>right</align><aligny>center</aligny>
+		<label>$INFO[ListItem.Label]</label>
+	</control></focusedlayout>
+</control>
+	<control type="label">
+		<left>50</left><top>400</top><width>900</width><height>60</height>
+		<font>font_body</font><textcolor>dimmer</textcolor><align>center</align>
+		<label>אין עדיין מועדפים</label>
+		<visible>Integer.IsEqual(Container(450).NumItems,0)</visible>
+	</control>
+</control>
+	</controls>
+</window>

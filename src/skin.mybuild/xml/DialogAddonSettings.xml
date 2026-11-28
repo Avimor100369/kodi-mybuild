@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">5</defaultcontrol>
+	<include>DialogPop</include>
+	<controls>
+
+<include>DialogShade</include>
+<control type="group">
+	<left>110</left><top>70</top><width>1700</width><height>940</height>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">1700</param><param name="height">940</param><param name="color">panel</param></include>
+	<control type="label" id="2">
+	<left>50</left><top>26</top><width>1600</width><height>56</height>
+	<font>font_heading</font><textcolor>text</textcolor><align>right</align><aligny>center</aligny>
+	<label></label>
+</control>
+<control type="image">
+	<left>50</left><top>92</top><width>1600</width><height>2</height>
+	<texture colordiffuse="20FFFFFF">common/white.png</texture>
+</control>
+	<control type="grouplist" id="3">
+		<left>1260</left><top>110</top><width>400</width><height>800</height>
+		<itemgap>8</itemgap><onleft>5</onleft><onright>5</onright>
+	</control>
+	<control type="image">
+		<left>1230</left><top>110</top><width>2</width><height>800</height>
+		<texture colordiffuse="20FFFFFF">common/white.png</texture>
+	</control>
+	<control type="grouplist" id="5">
+		<left>50</left><top>110</top><width>1150</width><height>660</height>
+		<itemgap>4</itemgap><pagecontrol>60</pagecontrol>
+		<onup>5</onup><ondown>9001</ondown><onleft>3</onleft><onright>3</onright>
+	</control>
+	<control type="scrollbar" id="60"><left>1210</left><top>110</top><height>660</height></control>
+	<control type="textbox" id="6">
+		<left>50</left><top>776</top><width>1150</width><height>60</height>
+		<font>font_small</font><textcolor>dimmer</textcolor><align>right</align>
+	</control>
+	<control type="grouplist" id="9001">
+	<left>50</left><top>840</top><width>1150</width><height>76</height>
+	<orientation>horizontal</orientation><align>center</align><itemgap>20</itemgap>
+	<onup>5</onup><ondown>5</ondown>
+	<control type="button" id="28"><width>240</width><height>76</height><label>אישור</label></control>
+	<control type="button" id="29"><width>240</width><height>76</height><label>ביטול</label></control>
+	<control type="button" id="30"><width>240</width><height>76</height><label>ברירת מחדל</label></control>
+</control>
+	<control type="group">
+		<visible>false</visible>
+		
+<control type="button" id="7"><width>1150</width><height>80</height><align>right</align><font>font_body</font>
+	<texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control>
+<control type="radiobutton" id="8"><width>1150</width><height>80</height></control>
+<control type="spincontrolex" id="9"><width>1150</width><height>80</height></control>
+<control type="button" id="10"><width>400</width><height>76</height><align>right</align><textoffsetx>30</textoffsetx>
+	<font>font_body</font><texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control>
+<control type="image" id="11"><width>1150</width><height>2</height><texture colordiffuse="20FFFFFF">common/white.png</texture></control>
+<control type="edit" id="12"><width>1150</width><height>80</height></control>
+<control type="sliderex" id="13"><width>1150</width><height>80</height></control>
+<control type="label" id="14"><width>1150</width><height>56</height><font>font_small_bold</font><textcolor>accent</textcolor><align>right</align><aligny>bottom</aligny></control>
+<control type="colorbutton" id="15"><width>1150</width><height>80</height></control>
+	</control>
+</control>
+	</controls>
+</window>

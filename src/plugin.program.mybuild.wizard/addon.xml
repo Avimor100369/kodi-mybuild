@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.program.mybuild.wizard" name="MyBuild Wizard - בילד ביתי" version="2.1.0" provider-name="MyBuild">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">One-click legal Kodi build: movies, series and interesting content</summary>
+    <summary lang="he_IL">בילד חוקי בלחיצה אחת: סרטים, סדרות ותוכן מעניין</summary>
+    <description lang="he_IL">מתקין תוספים חוקיים מהמאגר הרשמי של Kodi, מגדיר עברית, מעצב את הסקין ומוסיף קיצורי דרך למסך הבית.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>

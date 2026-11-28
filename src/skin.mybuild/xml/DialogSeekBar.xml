@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+
+<control type="group">
+	<visible>!Window.IsVisible(VideoOSD) + !Window.IsVisible(VideoFullScreen) + Player.HasVideo</visible>
+	<visible>Player.Seeking | Player.HasPerformedSeek(3)</visible>
+	<animation effect="fade" time="200">VisibleChange</animation>
+	
+<control type="image">
+	<left>0</left><top>620</top><width>1920</width><height>460</height>
+	<texture colordiffuse="F2000000">common/grad_v.png</texture>
+</control>
+<control type="label">
+	<left>80</left><top>770</top><width>1760</width><height>70</height>
+	<font>font_title</font><align>right</align>
+	<label>$INFO[VideoPlayer.Title]</label>
+</control>
+<control type="label">
+	<left>80</left><top>840</top><width>1760</width><height>40</height>
+	<font>font_small</font><textcolor>dim</textcolor><align>right</align>
+	<label>$INFO[VideoPlayer.TVShowTitle,, ]$INFO[VideoPlayer.Year]$INFO[Player.FinishTime,  •  מסתיים ב-]</label>
+</control>
+<control type="progress">
+	<left>80</left><top>900</top><width>1760</width><height>12</height>
+	<texturebg border="6" colordiffuse="30FFFFFF">common/pill.png</texturebg>
+	<midtexture border="6" colordiffuse="60FFFFFF">common/pill.png</midtexture>
+	<info>Player.ProgressCache</info>
+</control>
+<control type="progress">
+	<left>80</left><top>900</top><width>1760</width><height>12</height>
+	<texturebg/>
+	<midtexture border="6" colordiffuse="accent">common/pill.png</midtexture>
+	<info>Player.Progress</info>
+</control>
+<control type="label">
+	<left>80</left><top>924</top><width>400</width><height>40</height>
+	<font>font_small_bold</font><align>left</align>
+	<label>$INFO[Player.SeekTime]</label>
+</control>
+<control type="label">
+	<left>1440</left><top>924</top><width>400</width><height>40</height>
+	<font>font_small</font><textcolor>dim</textcolor><align>right</align>
+	<label>$INFO[Player.Duration]</label>
+</control>
+</control>
+	</controls>
+</window>

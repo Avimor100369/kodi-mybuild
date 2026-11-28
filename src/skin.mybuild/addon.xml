@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="skin.mybuild" version="1.1.0" name="MyBuild" provider-name="MyBuild">
+	<requires>
+		<import addon="xbmc.gui" version="5.17.0"/>
+	</requires>
+	<extension point="xbmc.gui.skin" debugging="false">
+		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">MyBuild - modern Hebrew skin</summary>
+		<summary lang="he_IL">MyBuild - סקין מודרני בעברית</summary>
+		<description lang="he_IL">סקין כהה ומודרני עם אריחים צבעוניים, חיפוש בולט ותמיכה מלאה בעברית.</description>
+		<platform>all</platform>
+		<license>MIT (fonts: SIL OFL 1.1, emoji art: Noto Emoji, OFL/Apache 2.0)</license>
+		<assets>
+			<icon>resources/icon.png</icon>
+			<fanart>resources/fanart.jpg</fanart>
+		</assets>
+	</extension>
+</addon>

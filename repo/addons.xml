@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="plugin.program.mybuild.wizard" name="MyBuild Wizard - בילד ביתי" version="2.1.0" provider-name="MyBuild">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">One-click legal Kodi build: movies, series and interesting content</summary>
+    <summary lang="he_IL">בילד חוקי בלחיצה אחת: סרטים, סדרות ותוכן מעניין</summary>
+    <description lang="he_IL">מתקין תוספים חוקיים מהמאגר הרשמי של Kodi, מגדיר עברית, מעצב את הסקין ומוסיף קיצורי דרך למסך הבית.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+
+<addon id="repository.mybuild" name="MyBuild Repository" version="1.0.0" provider-name="Avimor100369">
+	<extension point="xbmc.addon.repository" name="MyBuild Repository">
+		<dir>
+			<info compressed="false">https://raw.githubusercontent.com/Avimor100369/kodi-mybuild/main/repo/addons.xml</info>
+			<checksum>https://raw.githubusercontent.com/Avimor100369/kodi-mybuild/main/repo/addons.xml.md5</checksum>
+			<datadir zip="true">https://raw.githubusercontent.com/Avimor100369/kodi-mybuild/main/repo/zips/</datadir>
+			<hashes>false</hashes>
+		</dir>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">MyBuild add-on repository</summary>
+		<summary lang="he_IL">המאגר של MyBuild - עדכונים אוטומטיים לבילד ולסקין</summary>
+		<platform>all</platform>
+		<assets><icon>icon.png</icon></assets>
+	</extension>
+</addon>
+
+<addon id="skin.mybuild" version="1.1.0" name="MyBuild" provider-name="MyBuild">
+	<requires>
+		<import addon="xbmc.gui" version="5.17.0"/>
+	</requires>
+	<extension point="xbmc.gui.skin" debugging="false">
+		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">MyBuild - modern Hebrew skin</summary>
+		<summary lang="he_IL">MyBuild - סקין מודרני בעברית</summary>
+		<description lang="he_IL">סקין כהה ומודרני עם אריחים צבעוניים, חיפוש בולט ותמיכה מלאה בעברית.</description>
+		<platform>all</platform>
+		<license>MIT (fonts: SIL OFL 1.1, emoji art: Noto Emoji, OFL/Apache 2.0)</license>
+		<assets>
+			<icon>resources/icon.png</icon>
+			<fanart>resources/fanart.jpg</fanart>
+		</assets>
+	</extension>
+</addon>
+</addons>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">9001</defaultcontrol>
+	<include>FadeWindow</include>
+	<controls>
+
+<include>GlobalBackground</include>
+<include content="WindowHeader"><param name="title">הסקין שלי</param></include>
+<include content="Panel"><param name="left">260</param><param name="top">190</param><param name="width">1400</param><param name="height">800</param><param name="color">panel_glass</param></include>
+<control type="grouplist" id="9000">
+	<left>310</left><top>230</top><width>1300</width><height>740</height><itemgap>14</itemgap>
+	<control type="label"><width>1300</width><height>50</height><font>font_heading</font><label>ערכת צבע</label></control>
+	<control type="grouplist" id="9001">
+		<width>1300</width><height>76</height><orientation>horizontal</orientation><itemgap>14</itemgap><align>right</align>
+		<control type="button" id="200">
+	<width>300</width><height>76</height><label>אדום</label>
+	<onclick>RunPlugin(plugin://plugin.program.mybuild.wizard/?action=color&amp;c=defaults)</onclick>
+</control><control type="button" id="201">
+	<width>300</width><height>76</height><label>סגול</label>
+	<onclick>RunPlugin(plugin://plugin.program.mybuild.wizard/?action=color&amp;c=violet)</onclick>
+</control><control type="button" id="202">
+	<width>300</width><height>76</height><label>כתום</label>
+	<onclick>RunPlugin(plugin://plugin.program.mybuild.wizard/?action=color&amp;c=sunset)</onclick>
+</control><control type="button" id="203">
+	<width>300</width><height>76</height><label>ירוק</label>
+	<onclick>RunPlugin(plugin://plugin.program.mybuild.wizard/?action=color&amp;c=mint)</onclick>
+</control><control type="button" id="204">
+	<width>300</width><height>76</height><label>טורקיז</label>
+	<onclick>RunPlugin(plugin://plugin.program.mybuild.wizard/?action=color&amp;c=cyan)</onclick>
+</control>
+	</control>
+	<control type="image"><width>1300</width><height>2</height><texture colordiffuse="20FFFFFF">common/white.png</texture></control>
+	<control type="label"><width>1300</width><height>50</height><font>font_heading</font><label>מסך הבית</label></control>
+	<control type="radiobutton" id="301">
+		<width>1300</width><height>80</height><label>הצג שורת תצוגה מקדימה מתחת לקטגוריות</label>
+		<selected>!Skin.HasSetting(home_no_widget)</selected>
+		<onclick>Skin.ToggleSetting(home_no_widget)</onclick>
+	</control>
+	<control type="radiobutton" id="302">
+		<width>1300</width><height>80</height><label>הצג תמונת רקע של התוכן בזמן גלילה</label>
+		<selected>!Skin.HasSetting(home_no_hero)</selected>
+		<onclick>Skin.ToggleSetting(home_no_hero)</onclick>
+	</control>
+	<control type="radiobutton" id="303">
+		<width>1300</width><height>80</height><label>אנימציות מופחתות (למכשירים חלשים)</label>
+		<selected>Skin.HasSetting(reduced_motion)</selected>
+		<onclick>Skin.ToggleSetting(reduced_motion)</onclick>
+	</control>
+	<control type="image"><width>1300</width><height>2</height><texture colordiffuse="20FFFFFF">common/white.png</texture></control>
+	<control type="button" id="304">
+		<width>1300</width><height>80</height><align>right</align><label>הפעל את ויזארד ההתקנה מחדש</label>
+		<onclick>RunPlugin(plugin://plugin.program.mybuild.wizard/?action=wizard)</onclick>
+	</control>
+</control>
+	</controls>
+</window>

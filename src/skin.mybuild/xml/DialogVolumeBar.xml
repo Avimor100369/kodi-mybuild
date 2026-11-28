@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+
+<control type="group">
+	<left>760</left><top>40</top><width>400</width><height>90</height>
+	<animation effect="fade" time="200">WindowOpen</animation>
+	<animation effect="fade" time="200">WindowClose</animation>
+	<include content="Panel"><param name="left">0</param><param name="top">0</param><param name="width">400</param><param name="height">90</param><param name="color">panel</param></include>
+	<control type="image"><left>300</left><top>21</top><width>48</width><height>48</height><texture colordiffuse="accent">icons/audio.png</texture></control>
+	<control type="label"><left>40</left><top>0</top><width>240</width><height>90</height><aligny>center</aligny><font>font_body_bold</font>
+		<label>$VAR[VolumeLabel]</label></control>
+</control>
+	</controls>
+</window>

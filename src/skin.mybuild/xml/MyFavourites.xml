@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<defaultcontrol always="true">51</defaultcontrol>
+	<views>51,50,52</views>
+	<menucontrol>9500</menucontrol>
+	<include>FadeWindow</include>
+	<controls>
+		<include>GlobalBackground</include>
+		<control type="group">
+			<include>FadeWindow</include>
+			<include>MediaViews</include>
+		</control>
+		<include content="WindowHeader"><param name="title">מועדפים</param></include>
+		<include>MediaTopBar</include>
+		<include content="Spinner"><param name="visible">Container.IsUpdating</param></include>
+		<control type="label">
+			<left>200</left><top>500</top><width>1520</width><height>60</height>
+			<font>font_heading</font><textcolor>dimmer</textcolor><align>center</align>
+			<label>אין כאן פריטים</label>
+			<visible>Integer.IsEqual(Container.NumItems,0) + !Container.IsUpdating</visible>
+		</control>
+		<control type="label">
+			<left>70</left><top>1036</top><width>1780</width><height>36</height>
+			<font>font_tiny</font><textcolor>dimmer</textcolor><align>right</align>
+			<label>למעלה: תצוגה ומיון  •  לחיצה ארוכה / תפריט: אפשרויות נוספות</label>
+		</control>
+	</controls>
+</window>

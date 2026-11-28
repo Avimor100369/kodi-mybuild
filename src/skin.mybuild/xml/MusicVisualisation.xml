@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+	<controls>
+
+<control type="image"><texture>special://skin/backgrounds/aurora_dark.jpg</texture></control>
+<control type="visualisation" id="2"><visible>false</visible></control>
+<control type="group">
+	<left>260</left><top>220</top>
+	<control type="image">
+		<left>1000</left><top>0</top><width>400</width><height>400</height>
+		<texture background="true" diffuse="masks/mask_square.png">$INFO[Player.Art(thumb)]</texture><aspectratio>scale</aspectratio>
+	</control>
+	<control type="label"><left>0</left><top>80</top><width>960</width><height>80</height><font>font_huge</font><label>$INFO[MusicPlayer.Title]</label></control>
+	<control type="label"><left>0</left><top>170</top><width>960</width><height>50</height><font>font_heading</font><textcolor>dim</textcolor><label>$INFO[MusicPlayer.Artist]$INFO[MusicPlayer.Album,  •  ]</label></control>
+	<control type="label"><left>0</left><top>230</top><width>960</width><height>40</height><font>font_small</font><textcolor>accent</textcolor><label>$INFO[Player.Time]$INFO[Player.Duration, / ]</label></control>
+</control>
+	</controls>
+</window>
