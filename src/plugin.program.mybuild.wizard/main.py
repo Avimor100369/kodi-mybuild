@@ -211,6 +211,8 @@ def root():
         xbmcplugin.addDirectoryItem(HANDLE, url(cat=cid), li(title, desc), True)
     xbmcplugin.addDirectoryItem(HANDLE, url(action="update"),
                                 li("בדיקת עדכונים לבילד ולסקין", "מוריד עכשיו את הגרסה האחרונה מהמאגר"), False)
+    xbmcplugin.addDirectoryItem(HANDLE, url(action="fitscreen"),
+                                li("התאמת המסך (ביטול זום וצבעי ברירת מחדל)", "אם חלק מהמסך חתוך בצדדים"), False)
     xbmcplugin.addDirectoryItem(HANDLE, url(action="estuary"),
                                 li("מעבר זמני לסקין Estuary", "חזרה לסקין הרגיל של Kodi"), False)
     xbmcplugin.addDirectoryItem(HANDLE, url(action="wizard"),
@@ -321,6 +323,11 @@ def run():
         xbmc.executebuiltin("UpdateAddonRepos")
         xbmc.executebuiltin("UpdateLocalAddons")
         xbmcgui.Dialog().notification("MyBuild", "בודק עדכונים... הם יותקנו תוך דקה", ICON, 6000)
+        return
+    if params.get("action") == "fitscreen":
+        rpc("Settings.SetSettingValue", {"setting": "lookandfeel.skinzoom", "value": 0})
+        rpc("Settings.SetSettingValue", {"setting": "lookandfeel.skincolors", "value": "SKINDEFAULT"})
+        xbmcgui.Dialog().notification("MyBuild", "המסך הותאם", ICON, 4000)
         return
     if params.get("action") == "estuary":
         rpc("Settings.SetSettingValue", {"setting": "lookandfeel.skin", "value": "skin.estuary"})

@@ -216,10 +216,14 @@ def step_favourites():
 
 def step_accessibility():
     """נגישות: גודל ממשק ומקלדת נוחה."""
-    size = DIALOG.select("גודל טקסט וממשק", ["רגיל", "גדול (מומלץ לטלוויזיה)", "גדול מאוד"])
-    zoom = {0: 0, 1: 6, 2: 12}.get(size)
-    if zoom is not None:
-        set_setting("lookandfeel.skinzoom", zoom)
+    if xbmc.getSkinDir() == "skin.mybuild":
+        # הסקין MyBuild כבר מותאם לטלוויזיה; זום מגדיל את הממשק מעבר לשולי המסך
+        set_setting("lookandfeel.skinzoom", 0)
+    else:
+        size = DIALOG.select("גודל טקסט וממשק", ["רגיל", "גדול (מומלץ לטלוויזיה)", "גדול מאוד"])
+        zoom = {0: 0, 1: 6, 2: 12}.get(size)
+        if zoom is not None:
+            set_setting("lookandfeel.skinzoom", zoom)
     # מקלדת: עברית ואנגלית במקלדת המסך
     set_setting("locale.keyboardlayouts", ["English QWERTY", "Hebrew QWERTY"])
     # ניווט מהיר יותר ברשימות ואישור פעולות פחות
