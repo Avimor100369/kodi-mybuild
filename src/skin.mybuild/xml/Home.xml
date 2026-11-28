@@ -270,7 +270,7 @@
 					<item id="26">
 						<label>מועדפים</label>
 						<icon>tiles/favourites.png</icon>
-						<onclick>ActivateWindow(Favourites)</onclick>
+						<onclick>ActivateWindow(favouritesbrowser)</onclick>
 					</item>
 					<item id="27">
 						<label>הגדרות</label>
@@ -950,7 +950,7 @@
 					<width>120</width><height>96</height><label></label>
 					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
 					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
-					<onclick>ActivateWindow(Favourites)</onclick>
+					<onclick>ActivateWindow(favouritesbrowser)</onclick>
 					<onright>9100</onright>
 				</control>
 				<control type="image">

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window>
 	<controls>
+<control type="group">
+	<left>60</left><top>40</top>
+	<control type="label" id="10"><width>1200</width><height>44</height><font>font_body_bold</font><align>left</align></control>
+	<control type="label" id="11"><top>46</top><width>1200</width><height>40</height><font>font_small</font><textcolor>dim</textcolor><align>left</align></control>
+	<control type="label" id="12"><top>88</top><width>1200</width><height>40</height><font>font_small</font><textcolor>dim</textcolor><align>left</align></control>
+</control>
 
 <control type="group">
 	<visible>Player.ShowInfo | Player.Paused | Player.Forwarding | Player.Rewinding</visible>

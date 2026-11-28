@@ -3,6 +3,9 @@ import math
 import random
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+import os
+BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src")
+os.chdir(BASE)
 OUT = "skin.mybuild/media"
 EMOJI = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)
 SS = 4  # supersampling

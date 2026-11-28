@@ -3,6 +3,7 @@
 	<defaultcontrol always="true">9000</defaultcontrol>
 	<include>FadeWindow</include>
 	<controls>
+<control type="textbox" id="30"><left>100</left><top>200</top><width>1270</width><height>740</height><font>font_small</font><textcolor>dim</textcolor></control>
 
 <include>GlobalBackground</include>
 <include content="WindowHeader"><param name="title">מידע מערכת</param></include>

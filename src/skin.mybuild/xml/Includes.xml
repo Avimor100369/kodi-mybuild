@@ -41,8 +41,8 @@
 	</include>
 	<include name="DialogShade">
 		<control type="image">
-			<left>-200</left><top>-200</top><width>2320</width><height>1480</height>
-			<texture colordiffuse="CC03050C">common/white.png</texture>
+			<left>-1920</left><top>-1080</top><width>5760</width><height>3240</height>
+			<texture colordiffuse="CC000000">common/white.png</texture>
 			<animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
 			<animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
 		</control>

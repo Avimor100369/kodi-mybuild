@@ -33,7 +33,8 @@
 		<orientation>horizontal</orientation><itemgap>14</itemgap><align>right</align>
 		<control type="button" id="12"><width>200</width><height>76</height><font>font_small_bold</font><label>פתח</label></control>
 		<control type="button" id="6"><width>200</width><height>76</height><font>font_small_bold</font><label>התקן</label></control>
-		<control type="button" id="8"><width>200</width><height>76</height><font>font_small_bold</font><label>גרסאות</label></control>
+		<control type="button" id="8"><width>200</width><height>76</height><font>font_small_bold</font><label>עדכן</label></control>
+		<control type="button" id="14"><width>200</width><height>76</height><font>font_small_bold</font><label>גרסאות</label></control>
 		<control type="button" id="7"><width>200</width><height>76</height><font>font_small_bold</font><label>הפעל</label></control>
 		<control type="button" id="9"><width>200</width><height>76</height><font>font_small_bold</font><label>הגדרות</label></control>
 		<control type="button" id="10"><width>200</width><height>76</height><font>font_small_bold</font><label>תלויות</label></control>

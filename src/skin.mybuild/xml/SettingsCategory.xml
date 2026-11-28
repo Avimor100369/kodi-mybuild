@@ -9,8 +9,8 @@
 <control type="group">
 	<include content="Panel"><param name="left">60</param><param name="top">170</param><param name="width">1800</param><param name="height">870</param><param name="color">panel_glass</param></include>
 	<control type="grouplist" id="3">
-		<left>1440</left><top>200</top><width>390</width><height>800</height>
-		<itemgap>8</itemgap><onleft>5</onleft><onright>5</onright>
+		<left>1440</left><top>200</top><width>390</width><height>740</height>
+		<itemgap>8</itemgap><onleft>5</onleft><onright>5</onright><ondown>20</ondown>
 	</control>
 	<control type="image">
 		<left>1410</left><top>200</top><width>2</width><height>810</height>
@@ -26,10 +26,16 @@
 		<left>100</left><top>920</top><width>1270</width><height>100</height>
 		<font>font_small</font><textcolor>dimmer</textcolor><align>right</align>
 	</control>
-	<control type="button" id="20">
-		<left>100</left><top>120</top><width>360</width><height>60</height>
-		<font>font_small_bold</font><label>רמת הגדרות: $INFO[Control.GetLabel(20)]</label>
-		<visible>false</visible>
+	<control type="radiobutton" id="20">
+		<left>1440</left><top>960</top><width>390</width><height>70</height>
+		<font>font_small_bold</font><align>right</align><textoffsetx>30</textoffsetx>
+		<onclick>SettingsLevelChange</onclick>
+		<onup>3</onup><ondown>3</ondown><onleft>5</onleft><onright>5</onright>
+		<textureradioonfocus colordiffuse="text">icons/settings.png</textureradioonfocus>
+		<textureradioonnofocus colordiffuse="dim">icons/settings.png</textureradioonnofocus>
+		<textureradioofffocus colordiffuse="text">icons/settings.png</textureradioofffocus>
+		<textureradiooffnofocus colordiffuse="dim">icons/settings.png</textureradiooffnofocus>
+		<radiowidth>36</radiowidth><radioheight>36</radioheight>
 	</control>
 	<control type="label" id="2"><visible>false</visible></control>
 	<control type="group">

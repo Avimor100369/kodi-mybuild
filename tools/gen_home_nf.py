@@ -2,9 +2,7 @@
 """Netflix-style Home.xml for skin.mybuild: hero banner + horizontal rows + side nav (left)."""
 from urllib.parse import quote_plus
 from xml.sax.saxutils import escape
-import importlib.util
-
-spec = importlib.util.spec_from_file_location("gh", "/home/claude/skin/gen_home.py")
+import os
 P = "plugin://plugin.program.mybuild.wizard/"
 YTS = "plugin://plugin.video.youtube/kodion/search/query/?q="
 YTC = "plugin://plugin.video.youtube/channel/%s/"
@@ -48,7 +46,7 @@ CATS = [
     ("הסדרות שלי", "myshows", "ActivateWindow(Videos,videodb://tvshows/titles/,return)"),
     ("YouTube", "youtube", vid("plugin://plugin.video.youtube/")),
     ("רדיו", "radio", 'ActivateWindow(Music,"plugin://plugin.audio.radio_de/",return)'),
-    ("מועדפים", "favourites", "ActivateWindow(Favourites)"),
+    ("מועדפים", "favourites", "ActivateWindow(favouritesbrowser)"),
     ("הגדרות", "settings", "ActivateWindow(Settings)"),
 ]
 
@@ -208,7 +206,7 @@ rows_xml = "\n".join(row(i, *r) for i, r in enumerate(ROWS))
 NAV = [("search", "חיפוש", f'ActivateWindow(Videos,"{plug(action="newsearch")}",return)'),
        ("home", "בית", "SetFocus(9100)"),
        ("list", "קטגוריות", vid(P)),
-       ("star", "מועדפים", "ActivateWindow(Favourites)"),
+       ("star", "מועדפים", "ActivateWindow(favouritesbrowser)"),
        ("sliders", "הסקין שלי", "ActivateWindow(SkinSettings)"),
        ("settings", "הגדרות", "ActivateWindow(Settings)"),
        ("power", "יציאה", "ActivateWindow(ShutdownMenu)")]
@@ -376,5 +374,5 @@ HOME = f"""<?xml version="1.0" encoding="UTF-8"?>
 	</controls>
 </window>
 """
-open("/home/claude/skin/skin.mybuild/xml/Home.xml", "w", encoding="utf-8").write(HOME)
+open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "skin.mybuild", "xml", "Home.xml"), "w", encoding="utf-8").write(HOME)
 print("netflix home written")
