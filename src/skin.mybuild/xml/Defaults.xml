@@ -44,7 +44,7 @@
 		<font>font_body</font>
 		<textcolor>text</textcolor>
 		<focusedcolor>FFFFFFFF</focusedcolor>
-		<align>right</align>
+		<align>left</align>
 		<aligny>center</aligny>
 		<textoffsetx>30</textoffsetx>
 		<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>
@@ -53,7 +53,6 @@
 		<textureupfocus colordiffuse="FFFFFFFF">icons/arrow_right.png</textureupfocus>
 		<texturedown colordiffuse="dim">icons/arrow_left.png</texturedown>
 		<texturedownfocus colordiffuse="FFFFFFFF">icons/arrow_left.png</texturedownfocus>
-		<spinposx>30</spinposx>
 		<spinwidth>36</spinwidth>
 		<spinheight>36</spinheight>
 		<spincolor>dim</spincolor>
@@ -62,7 +61,7 @@
 		<font>font_body</font>
 		<textcolor>text</textcolor>
 		<focusedcolor>FFFFFFFF</focusedcolor>
-		<align>right</align>
+		<align>left</align>
 		<aligny>center</aligny>
 		<textoffsetx>30</textoffsetx>
 		<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>
@@ -72,7 +71,7 @@
 		<font>font_body</font>
 		<textcolor>text</textcolor>
 		<focusedcolor>FFFFFFFF</focusedcolor>
-		<align>right</align>
+		<align>left</align>
 		<textoffsetx>30</textoffsetx>
 		<sliderwidth>360</sliderwidth>
 		<sliderheight>14</sliderheight>
@@ -91,7 +90,7 @@
 		<font>font_body</font>
 		<textcolor>text</textcolor>
 		<focusedcolor>FFFFFFFF</focusedcolor>
-		<align>right</align>
+		<align>left</align>
 		<aligny>center</aligny>
 		<textoffsetx>30</textoffsetx>
 		<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>

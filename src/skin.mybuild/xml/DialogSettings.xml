@@ -38,7 +38,7 @@
 	<control type="group">
 		<visible>false</visible>
 		
-<control type="button" id="7"><width>1200</width><height>80</height><align>right</align><font>font_body</font>
+<control type="button" id="7"><width>1200</width><height>80</height><align>left</align><font>font_body</font>
 	<texturenofocus border="16" colordiffuse="00FFFFFF">common/panel_sm.png</texturenofocus></control>
 <control type="radiobutton" id="8"><width>1200</width><height>80</height></control>
 <control type="spincontrolex" id="9"><width>1200</width><height>80</height></control>
