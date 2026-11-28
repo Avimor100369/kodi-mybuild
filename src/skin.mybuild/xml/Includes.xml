@@ -133,6 +133,8 @@
 		<param name="id">0</param><param name="icon">icons/star.png</param><param name="onclick">noop</param>
 		<param name="width">76</param><param name="height">76</param><param name="iconsize">40</param>
 		<param name="iconleft">18</param><param name="icontop">18</param>
+		<param name="onleft">noop</param><param name="onright">noop</param>
+		<param name="onup">noop</param><param name="ondown">noop</param>
 		<definition>
 			<control type="group">
 				<width>$PARAM[width]</width><height>$PARAM[height]</height>
@@ -142,6 +144,8 @@
 					<texturefocus border="16" colordiffuse="accent">common/panel_sm.png</texturefocus>
 					<texturenofocus border="16" colordiffuse="row">common/panel_sm.png</texturenofocus>
 					<onclick>$PARAM[onclick]</onclick>
+					<onleft>$PARAM[onleft]</onleft><onright>$PARAM[onright]</onright>
+					<onup>$PARAM[onup]</onup><ondown>$PARAM[ondown]</ondown>
 				</control>
 				<control type="image">
 					<left>$PARAM[iconleft]</left><top>$PARAM[icontop]</top><width>$PARAM[iconsize]</width><height>$PARAM[iconsize]</height>

@@ -223,7 +223,8 @@ def nav_items():
 					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
 					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
 					<onclick>{escape(act)}</onclick>
-					<onright>9100</onright>
+					<onright>9100</onright><onleft>{cid}</onleft>
+					<onup>{cid - 1 if i else 9021 + len(NAV) - 1}</onup><ondown>{cid + 1 if i < len(NAV) - 1 else 9021}</ondown>
 				</control>
 				<control type="image">
 					<left>30</left><top>18</top><width>60</width><height>60</height>

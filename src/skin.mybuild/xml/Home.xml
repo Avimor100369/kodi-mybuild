@@ -894,7 +894,8 @@
 					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
 					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
 					<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/?action=newsearch",return)</onclick>
-					<onright>9100</onright>
+					<onright>9100</onright><onleft>9021</onleft>
+					<onup>9027</onup><ondown>9022</ondown>
 				</control>
 				<control type="image">
 					<left>30</left><top>18</top><width>60</width><height>60</height>
@@ -913,7 +914,8 @@
 					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
 					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
 					<onclick>SetFocus(9100)</onclick>
-					<onright>9100</onright>
+					<onright>9100</onright><onleft>9022</onleft>
+					<onup>9021</onup><ondown>9023</ondown>
 				</control>
 				<control type="image">
 					<left>30</left><top>18</top><width>60</width><height>60</height>
@@ -932,7 +934,8 @@
 					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
 					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
 					<onclick>ActivateWindow(Videos,"plugin://plugin.program.mybuild.wizard/",return)</onclick>
-					<onright>9100</onright>
+					<onright>9100</onright><onleft>9023</onleft>
+					<onup>9022</onup><ondown>9024</ondown>
 				</control>
 				<control type="image">
 					<left>30</left><top>18</top><width>60</width><height>60</height>
@@ -951,7 +954,8 @@
 					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
 					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
 					<onclick>ActivateWindow(favouritesbrowser)</onclick>
-					<onright>9100</onright>
+					<onright>9100</onright><onleft>9024</onleft>
+					<onup>9023</onup><ondown>9025</ondown>
 				</control>
 				<control type="image">
 					<left>30</left><top>18</top><width>60</width><height>60</height>
@@ -970,7 +974,8 @@
 					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
 					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
 					<onclick>ActivateWindow(SkinSettings)</onclick>
-					<onright>9100</onright>
+					<onright>9100</onright><onleft>9025</onleft>
+					<onup>9024</onup><ondown>9026</ondown>
 				</control>
 				<control type="image">
 					<left>30</left><top>18</top><width>60</width><height>60</height>
@@ -989,7 +994,8 @@
 					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
 					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
 					<onclick>ActivateWindow(Settings)</onclick>
-					<onright>9100</onright>
+					<onright>9100</onright><onleft>9026</onleft>
+					<onup>9025</onup><ondown>9027</ondown>
 				</control>
 				<control type="image">
 					<left>30</left><top>18</top><width>60</width><height>60</height>
@@ -1008,7 +1014,8 @@
 					<texturefocus colordiffuse="00FFFFFF">common/white.png</texturefocus>
 					<texturenofocus colordiffuse="00FFFFFF">common/white.png</texturenofocus>
 					<onclick>ActivateWindow(ShutdownMenu)</onclick>
-					<onright>9100</onright>
+					<onright>9100</onright><onleft>9027</onleft>
+					<onup>9026</onup><ondown>9021</ondown>
 				</control>
 				<control type="image">
 					<left>30</left><top>18</top><width>60</width><height>60</height>

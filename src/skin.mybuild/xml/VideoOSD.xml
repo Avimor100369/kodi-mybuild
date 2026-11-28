@@ -52,23 +52,23 @@
 		<orientation>horizontal</orientation><align>center</align><itemgap>20</itemgap>
 		<include content="IconButton"><param name="id">600</param><param name="icon">icons/prev.png</param>
 	<param name="onclick">PlayerControl(Previous)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
-	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">601</param><param name="icon">icons/rew.png</param>
+	<param name="iconleft">22</param><param name="icontop">22</param><param name="onleft">608</param><param name="onright">601</param></include><include content="IconButton"><param name="id">601</param><param name="icon">icons/rew.png</param>
 	<param name="onclick">Seek(-30)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
-	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">602</param><param name="icon">$VAR[PlayPauseIcon]</param>
+	<param name="iconleft">22</param><param name="icontop">22</param><param name="onleft">600</param><param name="onright">602</param></include><include content="IconButton"><param name="id">602</param><param name="icon">$VAR[PlayPauseIcon]</param>
 	<param name="onclick">PlayerControl(Play)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
-	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">603</param><param name="icon">icons/ff.png</param>
+	<param name="iconleft">22</param><param name="icontop">22</param><param name="onleft">601</param><param name="onright">603</param></include><include content="IconButton"><param name="id">603</param><param name="icon">icons/ff.png</param>
 	<param name="onclick">Seek(30)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
-	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">604</param><param name="icon">icons/next.png</param>
+	<param name="iconleft">22</param><param name="icontop">22</param><param name="onleft">602</param><param name="onright">604</param></include><include content="IconButton"><param name="id">604</param><param name="icon">icons/next.png</param>
 	<param name="onclick">PlayerControl(Next)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
-	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">605</param><param name="icon">icons/subtitles.png</param>
+	<param name="iconleft">22</param><param name="icontop">22</param><param name="onleft">603</param><param name="onright">605</param></include><include content="IconButton"><param name="id">605</param><param name="icon">icons/subtitles.png</param>
 	<param name="onclick">ActivateWindow(osdsubtitlesettings)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
-	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">606</param><param name="icon">icons/audio.png</param>
+	<param name="iconleft">22</param><param name="icontop">22</param><param name="onleft">604</param><param name="onright">606</param></include><include content="IconButton"><param name="id">606</param><param name="icon">icons/audio.png</param>
 	<param name="onclick">ActivateWindow(osdaudiosettings)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
-	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">607</param><param name="icon">icons/sliders.png</param>
+	<param name="iconleft">22</param><param name="icontop">22</param><param name="onleft">605</param><param name="onright">607</param></include><include content="IconButton"><param name="id">607</param><param name="icon">icons/sliders.png</param>
 	<param name="onclick">ActivateWindow(osdvideosettings)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
-	<param name="iconleft">22</param><param name="icontop">22</param></include><include content="IconButton"><param name="id">608</param><param name="icon">icons/stop.png</param>
+	<param name="iconleft">22</param><param name="icontop">22</param><param name="onleft">606</param><param name="onright">608</param></include><include content="IconButton"><param name="id">608</param><param name="icon">icons/stop.png</param>
 	<param name="onclick">PlayerControl(Stop)</param><param name="width">96</param><param name="height">96</param><param name="iconsize">52</param>
-	<param name="iconleft">22</param><param name="icontop">22</param></include>
+	<param name="iconleft">22</param><param name="icontop">22</param><param name="onleft">607</param><param name="onright">600</param></include>
 	</control>
 </control>
 	</controls>
