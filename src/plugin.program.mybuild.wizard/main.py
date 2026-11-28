@@ -209,6 +209,10 @@ def root():
                                 li("המשך צפייה", "סרטים ופרקים שהתחלת בספרייה"), True)
     for cid, title, desc, _items in CATEGORIES:
         xbmcplugin.addDirectoryItem(HANDLE, url(cat=cid), li(title, desc), True)
+    xbmcplugin.addDirectoryItem(HANDLE, url(action="update"),
+                                li("בדיקת עדכונים לבילד ולסקין", "מוריד עכשיו את הגרסה האחרונה מהמאגר"), False)
+    xbmcplugin.addDirectoryItem(HANDLE, url(action="estuary"),
+                                li("מעבר זמני לסקין Estuary", "חזרה לסקין הרגיל של Kodi"), False)
     xbmcplugin.addDirectoryItem(HANDLE, url(action="wizard"),
                                 li("ויזארד התקנה ועיצוב", "התקנת תוספים, עיצוב והגדרות"), False)
     xbmcplugin.endOfDirectory(HANDLE)
@@ -312,6 +316,16 @@ def run():
         theme = params.get("c", "defaults")
         rpc("Settings.SetSettingValue", {"setting": "lookandfeel.skincolors",
                                          "value": "SKINDEFAULT" if theme == "defaults" else theme})
+        return
+    if params.get("action") == "update":
+        xbmc.executebuiltin("UpdateAddonRepos")
+        xbmc.executebuiltin("UpdateLocalAddons")
+        xbmcgui.Dialog().notification("MyBuild", "בודק עדכונים... הם יותקנו תוך דקה", ICON, 6000)
+        return
+    if params.get("action") == "estuary":
+        rpc("Settings.SetSettingValue", {"setting": "lookandfeel.skin", "value": "skin.estuary"})
+        xbmc.sleep(3000)
+        xbmc.executebuiltin("SendClick(11)")
         return
     if params.get("action") == "wizard" or HANDLE < 0:
         import default
